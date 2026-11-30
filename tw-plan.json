@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T11:35:26.4774965Z",
+  "generated": "2026-11-30T12:04:07.0645843Z",
   "slots": 25,
   "absent": [],
   "short": [],
@@ -522,7 +522,7 @@
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2803626
+          "score": 2805543
         },
         {
           "team": "Home One",
@@ -557,7 +557,7 @@
         {
           "team": "Home One",
           "player": "CDave",
-          "score": 2310277
+          "score": 2310399
         },
         {
           "team": "Home One",
@@ -962,12 +962,12 @@
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2803626
+          "score": 2805543
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2803626
+          "score": 2805543
         },
         {
           "team": "Chimaera",

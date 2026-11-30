@@ -32,6 +32,7 @@
   .mark.kos{color:#fff;background:#c92a2a}
   .note{font-size:12px;color:var(--cb-dim);margin-top:18px;max-width:760px}
   .empty{color:var(--cb-dim);padding:16px 10px}
+  .free{color:#37b24d;font-weight:600}
 </style>
 <link rel="stylesheet" href="site.css">
 <script src="site.js" defer></script>
@@ -44,8 +45,9 @@
     <span id="shown"></span>
   </div>
   <div class="tblwrap"><table id="past"></table></div>
-  <p class="note">Recorded since tracking began. “Left” is the first refresh they were no longer in the guild (refreshes run every
-    few hours). Stays counts how many times they joined. Return marks: each return earns a mark that lasts a month; three marks
+  <p class="note">Members who left in the last 60 days. “Left” is the first refresh they were no longer in the guild (refreshes run every
+    few hours). GP, current guild and last activity are looked up about twice a day; <span class="free">No guild</span> means
+    they’re currently guildless. Stays counts how many times they joined. Return marks: each return earns a mark that lasts a month; three marks
     means kick on sight. Click an ally code to copy it.</p>
   <div id="cb-links"></div>
 
@@ -58,6 +60,7 @@
   const acode = n => { const s = String(n || ''); return s.length === 9 ? `${s.slice(0,3)}-${s.slice(3,6)}-${s.slice(6)}` : s; };
   const day = ms => ms ? new Date(ms).toLocaleDateString(undefined, { day:'numeric', month:'short', year:'numeric' }) : '—';
   const span = days => days < 60 ? `${days}d` : days < 730 ? `${Math.round(days / 30.4)}mo` : `${(days / 365).toFixed(1)}y`;
+  const mil = n => (n / 1e6).toFixed(1).replace(/\.0$/, '') + 'M';
   const ago = ms => { const d = Math.floor((Date.now() - ms) / 864e5); return d <= 0 ? 'today' : d === 1 ? 'yesterday' : span(d) + ' ago'; };
   const mark = m => m.kos ? '<span class="mark kos">Kick on sight</span>'
     : m.marks >= 2 ? '<span class="mark m2">Returned twice</span>'
@@ -65,7 +68,7 @@
 
   const rows = D.members || [];
   document.getElementById('lede').textContent =
-    `${rows.length} member${rows.length === 1 ? '' : 's'} have left since ${day(D.since)}, newest first.`;
+    `${rows.length} member${rows.length === 1 ? '' : 's'} left in the last ${D.windowDays || 60} days, newest first.`;
 
   const table = document.getElementById('past'), q = document.getElementById('q'), shown = document.getElementById('shown');
   function draw(){
@@ -73,7 +76,7 @@
     const list = rows.filter(m => !t || m.name.toLowerCase().includes(t) || (digits.length >= 3 && String(m.ally).includes(digits)));
     shown.textContent = t ? `${list.length} of ${rows.length}` : '';
     table.innerHTML = `<thead><tr><th>#</th><th>Member</th><th>Ally code</th><th>Joined</th><th>Left</th>` +
-      `<th class="num">Stayed</th><th class="num">Stays</th><th></th></tr></thead><tbody>` +
+      `<th class="num">Stayed</th><th class="num">Stays</th><th class="num">GP</th><th>Now in</th><th>Last active</th><th></th></tr></thead><tbody>` +
       (list.length ? list.map((m, i) => {
         const stayed = m.left && m.lastJoin ? Math.max(0, Math.round((m.left - m.lastJoin) / 864e5)) : null;
         return `<tr><td class="rank">${i + 1}</td>
@@ -83,8 +86,11 @@
           <td>${day(m.left)}<span class="dim">${m.left ? ago(m.left) : ''}</span></td>
           <td class="num">${stayed == null ? '—' : span(stayed)}</td>
           <td class="num">${m.stays}</td>
+          <td class="num">${m.gp ? mil(m.gp) : '—'}</td>
+          <td>${!m.checkedAt ? '<span class="dim">checking…</span>' : m.guild ? esc(m.guild) : '<span class="free">No guild</span>'}</td>
+          <td>${m.lastActive ? ago(m.lastActive) : '—'}</td>
           <td>${mark(m)}</td></tr>`;
-      }).join('') : `<tr><td colspan="8" class="empty">${rows.length ? 'Nobody matches that search.' : 'Nobody has left yet.'}</td></tr>`) +
+      }).join('') : `<tr><td colspan="11" class="empty">${rows.length ? 'Nobody matches that search.' : 'Nobody has left yet.'}</td></tr>`) +
       '</tbody>';
   }
   q.addEventListener('input', draw);

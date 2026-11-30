@@ -120,10 +120,15 @@ function memberTable(tableId, cols, chartCfg){
   let key=cols.find(c=>c.def)?.k||cols[0].k, asc=false;
   const tbl=document.getElementById(tableId);
   function draw(){
+    // A column can sort by its own value (c.sort) and break ties on another field (c.then).
+    const col=cols.find(c=>c.k===key)||{};
+    const val=m=>col.sort?col.sort(m):m[key];
     const rows=[...DATA.members].filter(m=>m[chartCfg.metric]!=null || key==='name').sort((a,b)=>{
-      let x=a[key],y=b[key];
+      let x=val(a),y=val(b);
       if(typeof x==="string"||typeof y==="string"){x=String(x||"");y=String(y||"");return asc?x.localeCompare(y):y.localeCompare(x);}
-      x=x??-1;y=y??-1;return asc?x-y:y-x;
+      x=x??-1;y=y??-1;
+      if(x===y&&col.then){x=a[col.then]??-1;y=b[col.then]??-1;}
+      return asc?x-y:y-x;
     });
     tbl.innerHTML=`<thead><tr>${cols.map(c=>`<th data-k="${c.k}" class="${c.k===key?(asc?'asc':'act'):''}">${c.label}</th>`).join("")}</tr></thead>`+
       `<tbody>${rows.map(m=>`<tr class="mem" data-id="${m.id}">${cols.map(c=>`<td class="${c.cls||'num'}">${c.render(m)}</td>`).join("")}</tr>`).join("")}</tbody>`;
@@ -146,13 +151,18 @@ memberTable('t-raids',[
 ],{hist:'history',metric:'lastRaidScore',label:'raid score',stroke:'var(--raid)',dot:'#b478f0',unit:'raids'});
 
 // deployRatio is precomputed + frozen at each TB's capture time (deploy GP ÷ member GP then),
-// so it doesn't skew as rosters grow. ≈ how many of the 6 TB phases a member deployed in.
+// so it doesn't skew as rosters grow. ≈ how many of the 6 TB phases a member deployed in — the
+// participation measure, so it's the default sort (rounded to a whole number, ties by GP deployed).
+const ratioInt=m=>m.deployRatio!=null?Math.round(m.deployRatio):null;
 memberTable('t-tb',[
   {k:'name',label:'Member',cls:'l',render:m=>nm(m)},
-  {k:'tbBanners',label:'Last TB banners',def:true,render:m=>fmt(m.tbBanners)},
+  {k:'deployRatio',label:'Deploy ÷ GP',def:true,sort:ratioInt,then:'tbDeploy',
+    render:m=> m.deployRatio!=null? `<span title="${m.deployRatio.toFixed(1)}× — about how many of the 6 phases">${ratioInt(m)}×</span>` : '—'},
   {k:'tbDeploy',label:'GP deployed',render:m=>fmt(m.tbDeploy)},
-  {k:'deployRatio',label:'Deploy ÷ GP',render:m=> m.deployRatio!=null? m.deployRatio.toFixed(1)+'×' : '—'},
-],{hist:'tbHistory',metric:'tbBanners',label:'TB banners',stroke:'var(--tb)',dot:'#2bb6c4',unit:'TBs'});
+  {k:'tbBanners',label:'Last TB banners',render:m=>fmt(m.tbBanners)},
+],{hist:'tbHistory',metric:'deployRatio',label:'TB banners',stroke:'var(--tb)',dot:'#2bb6c4',unit:'TBs',
+  // Second chart under the banners: participation per TB (deploy ÷ GP, 6 = every phase).
+  extra:m=>chartBlock(m.tbRatioHistory,esc(m.name)+" — Deploy ÷ GP per TB",'#37b24d','#5fd27a','TBs')});
 
 (function(){
   const tw=[...(DATA.tw||[])].sort((a,b)=>b.t-a.t);

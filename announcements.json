@@ -1,6 +1,24 @@
 [
   {
     "date": "2026-11-30",
+    "title": "Cloudy Bay is going semi-competitive",
+    "text": "We're raising the bar, step by step: 600 raid tickets a day (give a heads-up if you'll miss one), deploy in every TB phase, attack in every raid, deploy at least your assigned squads in TW when you sign up, keep working toward Reva, and be on our Discord. See the full list on the welcome page — and talk to us if you need help getting there.",
+    "link": "index.html"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Reva progress tracking",
+    "text": "The Reva readiness page now shows each member's score and a 14-day trend (▲ improving, ▼ dropping), with a small sparkline of your progress.",
+    "link": "reva-readiness.html"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "TB: participation as Deploy ÷ GP",
+    "text": "The TB member table is now sorted by GP deployed ÷ your GP (about how many of the 6 phases you deployed in). Open a member to see both their banners history and their Deploy ÷ GP per TB.",
+    "link": "tb.html"
+  },
+  {
+    "date": "2026-11-30",
     "title": "New: Past members",
     "text": "Everyone who has left the guild since mid-October, with ally codes, join and leave dates, and return marks. Searchable by name or ally code.",
     "link": "members-past.html"
