@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T12:04:07.0645843Z",
+  "generated": "2026-11-30T15:29:00.1002921Z",
   "slots": 25,
   "absent": [],
   "short": [],
@@ -552,7 +552,7 @@
         {
           "team": "Home One",
           "player": "Javin Vigil",
-          "score": 2318308
+          "score": 2323464
         },
         {
           "team": "Home One",
@@ -576,13 +576,13 @@
         },
         {
           "team": "Home One",
-          "player": "BlastBomber",
-          "score": 2265873
+          "player": "The Omega",
+          "score": 2269285
         },
         {
           "team": "Home One",
-          "player": "The Omega",
-          "score": 2254678
+          "player": "BlastBomber",
+          "score": 2265873
         }
       ],
       "note": ""
