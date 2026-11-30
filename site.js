@@ -31,7 +31,7 @@
       lede:'Every member’s roster, plus tools to plan your own farming.',
       pages:[
         { href:'player.html', title:'Players data', desc:'Roster, gear and relics, GP, journeys, mods — and the gear planner' },
-        { title:'Roster changes', desc:'Who joined, who left, and returning members', soon:true },
+        { href:'members-past.html', title:'Past members', desc:'Everyone who has left, with ally codes' },
       ]},
     { id:'recruit', href:'recruit.html', label:'Recruit', title:'Recruit',
       lede:'Our recruiting message with today’s numbers, ready to copy.',
@@ -49,7 +49,7 @@
   };
 
   // Which topic a sub-page belongs to.
-  const PARENT = { 'rote-platoons.html':'tb', 'tb-required.html':'tb', 'reva-readiness.html':'tb', 'tw-map.html':'tw', 'tw-teams.html':'tw', 'player.html':'members' };
+  const PARENT = { 'rote-platoons.html':'tb', 'tb-required.html':'tb', 'reva-readiness.html':'tb', 'tw-map.html':'tw', 'tw-teams.html':'tw', 'player.html':'members', 'members-past.html':'members' };
 
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const file = (location.pathname.split('/').pop() || 'index.html').toLowerCase();

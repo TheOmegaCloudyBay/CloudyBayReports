@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "New: Past members",
+    "text": "Everyone who has left the guild since mid-October, with ally codes, join and leave dates, and return marks. Searchable by name or ally code.",
+    "link": "members-past.html"
+  },
+  {
     "date": "2026-10-26",
     "title": "New: Recruit tab",
     "text": "Our recruiting message with always-current numbers and a copy button — share it wherever you recruit.",
