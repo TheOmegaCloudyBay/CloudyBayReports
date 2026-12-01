@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T02:36:05.4920945Z",
+  "generated": "2026-12-01T06:36:14.4762081Z",
   "slots": 25,
   "absent": [],
   "short": [],
@@ -535,7 +535,7 @@
         {
           "team": "Home One",
           "player": "Jchiodo",
-          "score": 2483821
+          "score": 2485067
         },
         {
           "team": "Home One",
@@ -569,13 +569,13 @@
         },
         {
           "team": "Home One",
-          "player": "Mol Eliza",
-          "score": 2285470
+          "player": "The Omega",
+          "score": 2290014
         },
         {
           "team": "Home One",
-          "player": "The Omega",
-          "score": 2269758
+          "player": "Mol Eliza",
+          "score": 2285470
         },
         {
           "team": "Home One",
@@ -1023,11 +1023,6 @@
           "weak": true
         },
         {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Guttheman",
-          "weak": true
-        },
-        {
           "team": "Zorii Resistance",
           "player": "Adrian",
           "weak": true
@@ -1043,18 +1038,13 @@
           "weak": true
         },
         {
-          "team": "Nightsisters",
+          "team": "Carth with Zaalbar Omicron",
           "player": "Theduke321",
           "weak": true
         },
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "jarek ryps",
-          "weak": true
-        },
-        {
-          "team": "Nightsisters",
-          "player": "Gaz the wise",
           "weak": true
         },
         {
@@ -1065,11 +1055,6 @@
         {
           "team": "Captain Rex Phoenix",
           "player": "ת ימע",
-          "weak": true
-        },
-        {
-          "team": "Bad Batch",
-          "player": "DeadSpace",
           "weak": true
         },
         {
@@ -1100,6 +1085,21 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "TOMER",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "DarthGab",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "Mol Eliza",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "DarthMalgus",
           "filler": true
         }
       ],
@@ -1148,11 +1148,6 @@
           "weak": true
         },
         {
-          "team": "Sith Triumvirate",
-          "player": "Guttheman",
-          "weak": true
-        },
-        {
           "team": "Commander Luke Skywalker",
           "player": "Adrian",
           "weak": true
@@ -1168,18 +1163,13 @@
           "weak": true
         },
         {
-          "team": "Carth with Zaalbar Omicron",
+          "team": "Great Mothers",
           "player": "Theduke321",
           "weak": true
         },
         {
           "team": "Sith Triumvirate",
           "player": "jarek ryps",
-          "weak": true
-        },
-        {
-          "team": "Great Mothers",
-          "player": "Gaz the wise",
           "weak": true
         },
         {
@@ -1191,26 +1181,6 @@
           "team": "Great Mothers",
           "player": "ת ימע",
           "weak": true
-        },
-        {
-          "team": "Captain Rex Phoenix",
-          "player": "DeadSpace",
-          "weak": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "DarthGab",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Mol Eliza",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "DarthMalgus",
-          "filler": true
         },
         {
           "team": "Carth with Zaalbar Omicron",
@@ -1230,6 +1200,36 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "DAVE115",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "Squaredevil",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "CDave",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "DeathlessKing",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "Eytanobi",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "Itsmemario",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "RoastMyChestnuts",
           "filler": true
         }
       ],
