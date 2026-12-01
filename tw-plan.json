@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T14:35:32.5032276Z",
+  "generated": "2026-12-01T18:35:44.9593847Z",
   "slots": 25,
   "absent": [],
   "short": [],
@@ -284,11 +284,11 @@
         },
         {
           "team": "Captain Rex Phoenix",
-          "player": "DarthGab"
+          "player": "Тай"
         },
         {
           "team": "Captain Rex Phoenix",
-          "player": "Тай"
+          "player": "DarthGab"
         },
         {
           "team": "Captain Rex Phoenix",
@@ -525,7 +525,7 @@
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2653530
+          "score": 2658943
         },
         {
           "team": "Home One",
@@ -970,7 +970,7 @@
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2653530
+          "score": 2658943
         }
       ],
       "note": ""
