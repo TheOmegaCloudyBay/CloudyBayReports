@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T18:35:48.3837705Z",
+  "generated": "2026-12-02T22:35:47.7158020Z",
   "slots": 25,
   "absent": [],
   "short": [],
@@ -499,7 +499,7 @@
         {
           "team": "Home One",
           "player": "DAVE115",
-          "score": 3422395
+          "score": 3425995
         },
         {
           "team": "Home One",
@@ -509,7 +509,7 @@
         {
           "team": "Home One",
           "player": "Itsmemario",
-          "score": 3093974
+          "score": 3122461
         },
         {
           "team": "Home One",
@@ -559,22 +559,22 @@
         {
           "team": "Home One",
           "player": "Matt The Radar Technician",
-          "score": 2299199
+          "score": 2299037
         },
         {
           "team": "Profundity",
           "player": "Matt The Radar Technician",
-          "score": 2299199
-        },
-        {
-          "team": "Home One",
-          "player": "The Omega",
-          "score": 2285954
+          "score": 2299037
         },
         {
           "team": "Home One",
           "player": "Mol Eliza",
           "score": 2285915
+        },
+        {
+          "team": "Home One",
+          "player": "The Omega",
+          "score": 2285092
         },
         {
           "team": "Home One",
@@ -919,12 +919,12 @@
         {
           "team": "Chimaera",
           "player": "DAVE115",
-          "score": 3422395
+          "score": 3425995
         },
         {
           "team": "Endurance",
           "player": "DAVE115",
-          "score": 3422395
+          "score": 3425995
         },
         {
           "team": "Chimaera",
@@ -939,12 +939,12 @@
         {
           "team": "Chimaera",
           "player": "Itsmemario",
-          "score": 3093974
+          "score": 3122461
         },
         {
           "team": "Endurance",
           "player": "Itsmemario",
-          "score": 3093974
+          "score": 3122461
         },
         {
           "team": "Chimaera",
