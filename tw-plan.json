@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T18:36:36.0102453Z",
+  "generated": "2026-12-03T22:36:12.1505001Z",
   "slots": 25,
   "absent": [],
   "short": [],
@@ -489,7 +489,7 @@
         {
           "team": "Home One",
           "player": "EW",
-          "score": 3805437
+          "score": 3811296
         },
         {
           "team": "Home One",
@@ -584,7 +584,7 @@
         {
           "team": "Home One",
           "player": "Adrian",
-          "score": 2091393
+          "score": 2091568
         }
       ],
       "note": ""
@@ -894,12 +894,12 @@
         {
           "team": "Chimaera",
           "player": "EW",
-          "score": 3805437
+          "score": 3811296
         },
         {
           "team": "Endurance",
           "player": "EW",
-          "score": 3805437
+          "score": 3811296
         },
         {
           "team": "Chimaera",
@@ -1037,11 +1037,6 @@
           "weak": true
         },
         {
-          "team": "Captain Rex Phoenix",
-          "player": "O7",
-          "weak": true
-        },
-        {
           "team": "Great Mothers",
           "player": "ת ימע",
           "weak": true
@@ -1105,6 +1100,11 @@
           "team": "Carth with Zaalbar Omicron",
           "player": "NeonZombie",
           "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "The Omega",
+          "filler": true
         }
       ],
       "note": ""
@@ -1167,19 +1167,9 @@
           "weak": true
         },
         {
-          "team": "Geonosians",
-          "player": "O7",
-          "weak": true
-        },
-        {
           "team": "Captain Rex Phoenix",
           "player": "ת ימע",
           "weak": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "The Omega",
-          "filler": true
         },
         {
           "team": "Carth with Zaalbar Omicron",
@@ -1234,6 +1224,16 @@
         {
           "team": "Commander Luke Skywalker",
           "player": "морфей",
+          "filler": true
+        },
+        {
+          "team": "Commander Luke Skywalker",
+          "player": "Chewwy29",
+          "filler": true
+        },
+        {
+          "team": "Commander Luke Skywalker",
+          "player": "Matt The Radar Technician",
           "filler": true
         }
       ],
