@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T10:39:02.4262030Z",
+  "generated": "2026-12-03T14:35:47.7555562Z",
   "slots": 25,
   "absent": [],
   "short": [],
@@ -514,7 +514,7 @@
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2805543
+          "score": 2805665
         },
         {
           "team": "Home One",
@@ -949,12 +949,12 @@
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2805543
+          "score": 2805665
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2805543
+          "score": 2805665
         },
         {
           "team": "Chimaera",
