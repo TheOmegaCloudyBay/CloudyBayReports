@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T14:37:05.6563422Z",
+  "generated": "2026-12-04T18:36:28.6344330Z",
   "slots": 25,
   "absent": [],
   "short": [],
@@ -509,7 +509,7 @@
         {
           "team": "Home One",
           "player": "Itsmemario",
-          "score": 3128597
+          "score": 3133465
         },
         {
           "team": "Home One",
@@ -519,7 +519,7 @@
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2661094
+          "score": 2663852
         },
         {
           "team": "Home One",
@@ -548,6 +548,11 @@
         },
         {
           "team": "Home One",
+          "player": "BlastBomber",
+          "score": 2336024
+        },
+        {
+          "team": "Home One",
           "player": "CDave",
           "score": 2335935
         },
@@ -570,11 +575,6 @@
           "team": "Home One",
           "player": "Mol Eliza",
           "score": 2285915
-        },
-        {
-          "team": "Home One",
-          "player": "BlastBomber",
-          "score": 2266889
         },
         {
           "team": "Home One",
@@ -934,12 +934,12 @@
         {
           "team": "Chimaera",
           "player": "Itsmemario",
-          "score": 3128597
+          "score": 3133465
         },
         {
           "team": "Endurance",
           "player": "Itsmemario",
-          "score": 3128597
+          "score": 3133465
         },
         {
           "team": "Chimaera",
@@ -954,12 +954,12 @@
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2661094
+          "score": 2663852
         },
         {
           "team": "Endurance",
           "player": "Тай",
-          "score": 2661094
+          "score": 2663852
         },
         {
           "team": "Chimaera",
