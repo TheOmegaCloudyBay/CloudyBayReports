@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T18:36:28.6344330Z",
+  "generated": "2026-12-04T22:36:13.3530993Z",
   "slots": 25,
   "absent": [],
   "short": [],
@@ -509,12 +509,12 @@
         {
           "team": "Home One",
           "player": "Itsmemario",
-          "score": 3133465
+          "score": 3135439
         },
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2805665
+          "score": 2805842
         },
         {
           "team": "Home One",
@@ -549,7 +549,7 @@
         {
           "team": "Home One",
           "player": "BlastBomber",
-          "score": 2336024
+          "score": 2336654
         },
         {
           "team": "Home One",
@@ -559,12 +559,12 @@
         {
           "team": "Home One",
           "player": "Matt The Radar Technician",
-          "score": 2299037
+          "score": 2298077
         },
         {
           "team": "Profundity",
           "player": "Matt The Radar Technician",
-          "score": 2299037
+          "score": 2298077
         },
         {
           "team": "Home One",
@@ -778,12 +778,12 @@
         },
         {
           "team": "General Skywalker 501st",
-          "player": "морфей",
+          "player": "GabiZK90",
           "filler": true
         },
         {
           "team": "General Skywalker 501st",
-          "player": "GabiZK90",
+          "player": "морфей",
           "filler": true
         },
         {
@@ -934,22 +934,22 @@
         {
           "team": "Chimaera",
           "player": "Itsmemario",
-          "score": 3133465
+          "score": 3135439
         },
         {
           "team": "Endurance",
           "player": "Itsmemario",
-          "score": 3133465
+          "score": 3135439
         },
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2805665
+          "score": 2805842
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2805665
+          "score": 2805842
         },
         {
           "team": "Chimaera",
