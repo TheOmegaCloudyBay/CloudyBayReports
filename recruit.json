@@ -2,7 +2,7 @@
   "flavours": [
     {
       "name": "Short",
-      "template": "**⚓ Cloudy Bay is recruiting!**\n\nA semi-competitive guild.\n\n• **Rise of the Empire:** up to {tbStarsBest} stars\n• **Raids:** Droid Destruction — {raidStatus}\n• **Members:** {members}/{memberMax} · {guildGp} guild GP\n\n**What we expect** (semi-competitive)\n• 600 raid tickets every day\n• Deploy in every TB phase\n• Attack in every raid\n• TW: deploy at least your assigned squads when signed up\n• Keep working toward Reva\n• Discord is mandatory · {minGp}+ GP to join\n\nLooking for active, friendly members to join us on our quest for glory and credits!\n🔗 Discord: https://discord.gg/pwecTHqru3\n🌐 Guild site: https://cloudybay.online"
+      "template": "**⚓ Cloudy Bay is recruiting!**\n\n• **Rise of the Empire:** up to {tbStarsBest} stars\n• **Raids:** Droid Destruction — {raidStatus}\n• **Members:** {members}/{memberMax} · {guildGp} guild GP\n\n**What we expect**\n• 600 raid tickets every day\n• Deploy in every TB phase\n• Attack in every raid\n• TW: deploy at least your assigned squads when signed up\n• Keep working toward Reva\n• Discord is mandatory · {minGp}+ GP to join\n\nLooking for active, friendly members to join us on our quest for glory and credits!\n🔗 Discord: https://discord.gg/pwecTHqru3\n🌐 Guild site: https://cloudybay.online"
     },
     {
       "name": "Recruiting site",
