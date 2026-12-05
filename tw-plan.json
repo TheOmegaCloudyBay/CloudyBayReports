@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T14:35:51.8668537Z",
+  "generated": "2026-12-05T22:36:01.9307112Z",
   "slots": 25,
   "absent": [],
   "short": [],
@@ -464,12 +464,12 @@
         {
           "team": "Home One",
           "player": "MrKrol",
-          "score": 4227817
+          "score": 4229179
         },
         {
           "team": "Profundity",
           "player": "MrKrol",
-          "score": 4227817
+          "score": 4229179
         },
         {
           "team": "Home One",
@@ -499,7 +499,7 @@
         {
           "team": "Home One",
           "player": "TOMER",
-          "score": 3455478
+          "score": 3470342
         },
         {
           "team": "Home One",
@@ -509,12 +509,12 @@
         {
           "team": "Home One",
           "player": "Itsmemario",
-          "score": 3135439
+          "score": 3142625
         },
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2808216
+          "score": 2808833
         },
         {
           "team": "Home One",
@@ -549,7 +549,7 @@
         {
           "team": "Home One",
           "player": "BlastBomber",
-          "score": 2336654
+          "score": 2337783
         },
         {
           "team": "Home One",
@@ -569,7 +569,7 @@
         {
           "team": "Home One",
           "player": "The Omega",
-          "score": 2291696
+          "score": 2296243
         },
         {
           "team": "Home One",
@@ -584,7 +584,7 @@
         {
           "team": "Home One",
           "player": "Adrian",
-          "score": 2091203
+          "score": 2089083
         }
       ],
       "note": ""
@@ -854,12 +854,12 @@
         {
           "team": "Chimaera",
           "player": "MrKrol",
-          "score": 4227817
+          "score": 4229179
         },
         {
           "team": "Endurance",
           "player": "MrKrol",
-          "score": 4227817
+          "score": 4229179
         },
         {
           "team": "Chimaera",
@@ -914,12 +914,12 @@
         {
           "team": "Chimaera",
           "player": "TOMER",
-          "score": 3455478
+          "score": 3470342
         },
         {
           "team": "Endurance",
           "player": "TOMER",
-          "score": 3455478
+          "score": 3470342
         },
         {
           "team": "Chimaera",
@@ -934,22 +934,22 @@
         {
           "team": "Chimaera",
           "player": "Itsmemario",
-          "score": 3135439
+          "score": 3142625
         },
         {
           "team": "Endurance",
           "player": "Itsmemario",
-          "score": 3135439
+          "score": 3142625
         },
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2808216
+          "score": 2808833
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2808216
+          "score": 2808833
         },
         {
           "team": "Chimaera",
@@ -1012,8 +1012,8 @@
           "weak": true
         },
         {
-          "team": "Gungans",
-          "player": "FallenProphett",
+          "team": "Tuskens",
+          "player": "GabiZK90",
           "weak": true
         },
         {
@@ -1137,13 +1137,13 @@
           "weak": true
         },
         {
-          "team": "Tuskens",
-          "player": "GabiZK90",
+          "team": "Commander Luke Skywalker",
+          "player": "Adrian",
           "weak": true
         },
         {
-          "team": "Commander Luke Skywalker",
-          "player": "Adrian",
+          "team": "Gungans",
+          "player": "FallenProphett",
           "weak": true
         },
         {
