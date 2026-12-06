@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T10:38:31.5322874Z",
+  "generated": "2026-12-06T19:48:52.8263465Z",
   "slots": 25,
   "absent": [],
   "short": [],
@@ -511,17 +511,17 @@
         {
           "team": "Home One",
           "player": "Itsmemario",
-          "score": 3142625
+          "score": 3142835
         },
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2808833
+          "score": 2810920
         },
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2664325
+          "score": 2664647
         },
         {
           "team": "Home One",
@@ -556,7 +556,7 @@
         {
           "team": "Home One",
           "player": "CDave",
-          "score": 2335935
+          "score": 2337474
         },
         {
           "team": "Home One",
@@ -571,7 +571,7 @@
         {
           "team": "Home One",
           "player": "The Omega",
-          "score": 2296243
+          "score": 2293868
         },
         {
           "team": "Home One",
@@ -936,32 +936,32 @@
         {
           "team": "Chimaera",
           "player": "Itsmemario",
-          "score": 3142625
+          "score": 3142835
         },
         {
           "team": "Endurance",
           "player": "Itsmemario",
-          "score": 3142625
+          "score": 3142835
         },
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2808833
+          "score": 2810920
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2808833
+          "score": 2810920
         },
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2664325
+          "score": 2664647
         },
         {
           "team": "Endurance",
           "player": "Тай",
-          "score": 2664325
+          "score": 2664647
         },
         {
           "team": "Chimaera",
@@ -1039,6 +1039,11 @@
           "weak": true
         },
         {
+          "team": "Sith Triumvirate",
+          "player": "harel",
+          "weak": true
+        },
+        {
           "team": "Great Mothers",
           "player": "ת ימע",
           "weak": true
@@ -1102,11 +1107,6 @@
           "team": "Carth with Zaalbar Omicron",
           "player": "The Omega",
           "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Javin Vigil",
-          "filler": true
         }
       ],
       "note": ""
@@ -1169,9 +1169,19 @@
           "weak": true
         },
         {
+          "team": "Nightsisters",
+          "player": "harel",
+          "weak": true
+        },
+        {
           "team": "Captain Rex Phoenix",
           "player": "ת ימע",
           "weak": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "Javin Vigil",
+          "filler": true
         },
         {
           "team": "Carth with Zaalbar Omicron",
@@ -1226,16 +1236,6 @@
         {
           "team": "Commander Luke Skywalker",
           "player": "морфей",
-          "filler": true
-        },
-        {
-          "team": "Commander Luke Skywalker",
-          "player": "Matt The Radar Technician",
-          "filler": true
-        },
-        {
-          "team": "Commander Luke Skywalker",
-          "player": "жало",
           "filler": true
         }
       ],
