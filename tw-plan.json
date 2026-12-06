@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T22:36:01.9307112Z",
+  "generated": "2026-12-06T02:35:53.6261316Z",
   "slots": 25,
   "absent": [],
   "short": [],
@@ -243,20 +243,12 @@
           "player": "Itsmemario"
         },
         {
-          "team": "Iden Versio Special Forces",
-          "player": "THEDEATHLORD"
-        },
-        {
           "team": "Rogue One",
           "player": "Тай"
         },
         {
           "team": "Rogue One",
           "player": "Itsmemario"
-        },
-        {
-          "team": "Rogue One",
-          "player": "THEDEATHLORD"
         },
         {
           "team": "Rogue One",
@@ -325,12 +317,7 @@
           "team": "Taron Malicos",
           "player": "Eytanobi",
           "filler": true
-        }
-      ],
-      "note": ""
-    },
-    "mfb": {
-      "units": [
+        },
         {
           "team": "Taron Malicos",
           "player": "TOMER",
@@ -340,7 +327,12 @@
           "team": "Taron Malicos",
           "player": "MrKrol",
           "filler": true
-        },
+        }
+      ],
+      "note": ""
+    },
+    "mfb": {
+      "units": [
         {
           "team": "Taron Malicos",
           "player": "EW",
@@ -454,6 +446,16 @@
         {
           "team": "Great Mothers",
           "player": "CDave",
+          "filler": true
+        },
+        {
+          "team": "Great Mothers",
+          "player": "жало",
+          "filler": true
+        },
+        {
+          "team": "Great Mothers",
+          "player": "TOMER",
           "filler": true
         }
       ],
@@ -593,16 +595,6 @@
       "units": [
         {
           "team": "Great Mothers",
-          "player": "жало",
-          "filler": true
-        },
-        {
-          "team": "Great Mothers",
-          "player": "TOMER",
-          "filler": true
-        },
-        {
-          "team": "Great Mothers",
           "player": "Vibara",
           "filler": true
         },
@@ -715,12 +707,7 @@
           "team": "Sith Triumvirate",
           "player": "MrKrol",
           "filler": true
-        }
-      ],
-      "note": ""
-    },
-    "mbb": {
-      "units": [
+        },
         {
           "team": "Sith Triumvirate",
           "player": "TOMER",
@@ -730,7 +717,12 @@
           "team": "Sith Triumvirate",
           "player": "CDave",
           "filler": true
-        },
+        }
+      ],
+      "note": ""
+    },
+    "mbb": {
+      "units": [
         {
           "team": "Sith Triumvirate",
           "player": "Eytanobi",
@@ -769,6 +761,11 @@
         {
           "team": "Sith Triumvirate",
           "player": "DAVE115",
+          "filler": true
+        },
+        {
+          "team": "Sith Triumvirate",
+          "player": "Chewwy29",
           "filler": true
         },
         {
@@ -844,6 +841,11 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "Mol Eliza",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "DarthMalgus",
           "filler": true
         }
       ],
@@ -1043,11 +1045,6 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
-          "player": "DarthMalgus",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
           "player": "4L1V3 2 THR1V3",
           "filler": true
         },
@@ -1104,6 +1101,11 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "The Omega",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "Javin Vigil",
           "filler": true
         }
       ],
@@ -1173,11 +1175,6 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
-          "player": "Javin Vigil",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
           "player": "Забулдыга",
           "filler": true
         },
@@ -1223,17 +1220,22 @@
         },
         {
           "team": "Commander Luke Skywalker",
-          "player": "морфей",
-          "filler": true
-        },
-        {
-          "team": "Commander Luke Skywalker",
           "player": "Chewwy29",
           "filler": true
         },
         {
           "team": "Commander Luke Skywalker",
+          "player": "морфей",
+          "filler": true
+        },
+        {
+          "team": "Commander Luke Skywalker",
           "player": "Matt The Radar Technician",
+          "filler": true
+        },
+        {
+          "team": "Commander Luke Skywalker",
+          "player": "жало",
           "filler": true
         }
       ],
