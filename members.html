@@ -109,7 +109,9 @@
   const existing = D.rows.filter(r => daysIn(r) >= 30).map(r => r.gp || 0);
   const lowestExisting = existing.length ? Math.min(...existing) : 0;
   // Only members in their first week are judged — past that, a member the guild kept is never marked.
-  const lowReason = r => daysIn(r) >= 7 ? null
+  // PAUSED 2026-12-06: recruiting new players with no GP minimum. Set to true to bring the rule back.
+  const GP_THRESHOLD = false;
+  const lowReason = r => !GP_THRESHOLD || daysIn(r) >= 7 ? null
     : (r.gp || 0) < 0.7 * avgGp
       ? `GP ${mil(r.gp)} is under 70% of the guild average (${mil(avgGp)})`
     : daysIn(r) < 30 && (r.gp || 0) < lowestExisting
@@ -171,7 +173,8 @@
   document.getElementById('note').innerHTML =
     `Names are colored by assessment rank — deep green for the top, yellowish green further down. Hover a name for the breakdown: ` +
     `the score averages <b>Participation</b> (raid tickets, TB deployment, raid turnout, Reva readiness, plus a small bonus for an ` +
-    `improving raid score) and <b>Worth</b> (raid score, TB GP deployed, GP). Members in their first month are tagged <i>newly joined</i>. <b style="color:#ff6b5e">Below threshold</b> (red name): a member in their first week with GP under 70% of the guild average, or less GP than every existing member — hover the tag for why. ` +
+    `improving raid score) and <b>Worth</b> (raid score, TB GP deployed, GP). Members in their first month are tagged <i>newly joined</i>. ` +
+    (GP_THRESHOLD ? `<b style="color:#ff6b5e">Below threshold</b> (red name): a member in their first week with GP under 70% of the guild average, or less GP than every existing member — hover the tag for why. ` : '') +
     `<b>Returns</b>: members who rejoined after leaving get a mark that lasts a month; three marks means kick on sight.`;
 })();
 </script>

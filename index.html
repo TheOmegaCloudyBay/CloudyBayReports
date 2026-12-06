@@ -72,6 +72,7 @@
 
   <p>Cloudy Bay is a free-to-play friendly guild — spending will never be a requirement.</p>
   <p id="results">We currently run <b>Rise of the Empire</b> and do <b>Order 66</b>.</p>
+  <p><b>New players are welcome</b> — there’s no minimum GP to join, and we’ll help you grow.</p>
   <p>We’re looking for active, friendly members to join us on our quest for glory and credits.</p>
 
   <div class="glance" id="glance" hidden></div>
@@ -91,7 +92,7 @@
     <li><b>Territory War:</b> if you sign up, deploy at least your assigned defense squads.</li>
     <li><b>Reva:</b> keep working toward a Reva-ready team — your progress is tracked on the site.</li>
     <li><b>Discord:</b> being on our Discord is mandatory.</li>
-    <li><b id="mingp">5M+ Galactic Power</b> to join.</li>
+    <li><b>Galactic Power:</b> no minimum to join — new players are welcome.</li>
     <li><b>Going away?</b> Tell an officer on Discord. Inactive members without notice are removed.</li>
     <li><b>Leaving and coming back is tracked.</b> A third return isn’t accepted.</li>
   </ul>
@@ -160,10 +161,6 @@
         parts.push(`do <b>${esc(RAIDS[m.raid.id] || m.raid.id)}</b> with a score of <b>${mil(m.raid.score)}</b>${crate}`);
       }
       if (parts.length) document.getElementById('results').innerHTML = parts.join(', and ') + '.';
-
-      // Join requirement: 80% of the guild's average GP, rounded down to the nearest 500k.
-      const minGp = Math.floor(m.gp / Math.max(1, m.members) * 0.8 / 5e5) * 5e5;
-      if (minGp > 0) document.getElementById('mingp').textContent = mil(minGp) + '+ Galactic Power';
 
       const el = document.getElementById('glance');
       el.innerHTML =
