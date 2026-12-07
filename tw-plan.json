@@ -1,8 +1,13 @@
 {
-  "generated": "2026-12-06T19:48:52.8263465Z",
+  "generated": "2026-12-07T05:07:47.8807581Z",
   "slots": 25,
   "absent": [],
-  "short": [],
+  "short": [
+    {
+      "name": "Hersh Bathens",
+      "squads": 1
+    }
+  ],
   "dropped": 0,
   "note": "Plan — Galactic Legends split between the front zones, then our best defense teams, best in front. Every member has at least 2 placements (a fleet counts).",
   "zones": {
@@ -521,7 +526,7 @@
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2664647
+          "score": 2665312
         },
         {
           "team": "Home One",
@@ -571,7 +576,7 @@
         {
           "team": "Home One",
           "player": "The Omega",
-          "score": 2293868
+          "score": 2288779
         },
         {
           "team": "Home One",
@@ -956,12 +961,12 @@
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2664647
+          "score": 2665312
         },
         {
           "team": "Endurance",
           "player": "Тай",
-          "score": 2664647
+          "score": 2665312
         },
         {
           "team": "Chimaera",
@@ -1049,6 +1054,11 @@
           "weak": true
         },
         {
+          "team": "Captain Rex Phoenix",
+          "player": "Hersh Bathens",
+          "weak": true
+        },
+        {
           "team": "Carth with Zaalbar Omicron",
           "player": "4L1V3 2 THR1V3",
           "filler": true
@@ -1101,11 +1111,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "NeonZombie",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "The Omega",
           "filler": true
         }
       ],
@@ -1180,6 +1185,11 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
+          "player": "The Omega",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
           "player": "Javin Vigil",
           "filler": true
         },
@@ -1231,11 +1241,6 @@
         {
           "team": "Commander Luke Skywalker",
           "player": "Chewwy29",
-          "filler": true
-        },
-        {
-          "team": "Commander Luke Skywalker",
-          "player": "морфей",
           "filler": true
         }
       ],
