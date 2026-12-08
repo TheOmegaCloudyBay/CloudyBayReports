@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T06:37:08.2624556Z",
+  "generated": "2026-12-08T10:35:34.9299306Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -445,6 +445,11 @@
         },
         {
           "team": "Great Mothers",
+          "player": "Chewwy29",
+          "filler": true
+        },
+        {
+          "team": "Great Mothers",
           "player": "MrKrol",
           "filler": true
         },
@@ -456,11 +461,6 @@
         {
           "team": "Great Mothers",
           "player": "жало",
-          "filler": true
-        },
-        {
-          "team": "Great Mothers",
-          "player": "TOMER",
           "filler": true
         }
       ],
@@ -600,6 +600,11 @@
       "units": [
         {
           "team": "Great Mothers",
+          "player": "TOMER",
+          "filler": true
+        },
+        {
+          "team": "Great Mothers",
           "player": "Vibara",
           "filler": true
         },
@@ -717,17 +722,17 @@
           "team": "Sith Triumvirate",
           "player": "Vibara",
           "filler": true
-        },
-        {
-          "team": "Sith Triumvirate",
-          "player": "TOMER",
-          "filler": true
         }
       ],
       "note": ""
     },
     "mbb": {
       "units": [
+        {
+          "team": "Sith Triumvirate",
+          "player": "TOMER",
+          "filler": true
+        },
         {
           "team": "Sith Triumvirate",
           "player": "CDave",
@@ -846,11 +851,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "TOMER",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Mol Eliza",
           "filler": true
         }
       ],
@@ -1009,7 +1009,7 @@
           "weak": true
         },
         {
-          "team": "Great Mothers",
+          "team": "Baylan Skoll",
           "player": "Chewwy29",
           "weak": true
         },
@@ -1070,6 +1070,11 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
+          "player": "Mol Eliza",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
           "player": "DarthMalgus",
           "filler": true
         },
@@ -1106,11 +1111,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "DeathlessKing",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Eytanobi",
           "filler": true
         }
       ],
@@ -1195,6 +1195,11 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
+          "player": "Eytanobi",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
           "player": "Itsmemario",
           "filler": true
         },
@@ -1236,11 +1241,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "FallenProphett",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Jerome Willem",
           "filler": true
         }
       ],
