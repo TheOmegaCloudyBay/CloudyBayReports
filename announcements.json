@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "Gear planner: plan toons you haven't unlocked yet",
+    "text": "The Gear planner on your player page (Characters tab) now also lists the characters you don't have yet, tagged “locked”. Tick one to see every gear piece and relic material it needs to reach G13 R7 (or pick another target) — handy for planning a GL or journey unit before it unlocks.",
+    "link": "player.html"
+  },
+  {
     "date": "2026-12-06",
     "title": "New players welcome — no minimum GP",
     "text": "We're opening our doors: there's no minimum GP to join for now, and new players are welcome. Know someone just starting out? Invite them — the Recruit tab has a message ready to copy. The “Below threshold” tag on the Members page is off for now too.",

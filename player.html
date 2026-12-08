@@ -87,6 +87,7 @@
   .crow .ctgt{font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--txt);margin:0;width:100%}
   .crow .cneed{font-size:12px;color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;cursor:pointer;min-width:64px}
   .crow .cneed .done{color:#37b24d}
+  .clock{font-size:10.5px;color:#e0b53d;border:1px solid rgba(224,181,61,.45);border-radius:20px;padding:0 7px;white-space:nowrap}
   .cdet:empty{display:none}
   .cdet{padding:2px 13px 10px}
   .ptotal:empty{display:none}
@@ -320,7 +321,9 @@ async function assets(){
   if (ASSETS) return ASSETS;
   const [gear, ename, relic, mname, salv] = await Promise.all(
     ["gear-recipes","equip-names","relic-recipes","mat-names","gear-salvage"].map(n => getJSON(`data/${n}.json`)));
-  ASSETS = { gear, ename, relic, mname, salv };
+  // optional: playable-unit list + names, used to also offer characters not unlocked yet
+  const [kind, unames] = await Promise.all(["unit-kind","unit-names"].map(n => getJSON(`data/${n}.json`).catch(() => null)));
+  ASSETS = { gear, ename, relic, mname, salv, kind, unames };
   return ASSETS;
 }
 // gear pieces needed per tier [fromGear, toGear), skipping slots already equipped on fromGear
@@ -405,9 +408,19 @@ async function renderPlanner(chars, code){
   try { const raw = await getJSON(`players/${code}-inv.json`); inv = addInto(addInto({}, raw.equipment||{}), raw.material||{}); }
   catch { inv = null; }
 
+  // Characters not unlocked yet: playable (unit-kind "char"), named, with gear data. Costed from G1 R0.
+  const ownedIds = new Set(chars.map(u => u.b));
+  const locked = ASSETS.kind && ASSETS.unames
+    ? Object.entries(ASSETS.kind)
+        .filter(([b,k]) => k === "char" && !ownedIds.has(b) && ASSETS.gear[b] && ASSETS.unames[b])
+        .map(([b]) => ({ b, n: ASSETS.unames[b], r: 0, g: 1, rt: 0, eq: [], locked: true }))
+    : [];
+  chars = chars.concat(locked);
+
   const topt = TARGETS.map(([v,l])=>`<option value="${v}">${l}</option>`).join("");
   host.innerHTML = `<h2>Gear planner</h2>
-    <div class="sub" style="margin:-6px 0 12px">Tick the units you want to upgrade, pick a target for each, and the combined materials appear below.</div>
+    <div class="sub" style="margin:-6px 0 12px">Tick the units you want to upgrade, pick a target for each, and the combined materials appear below.${locked.length
+      ? ` Includes the ${locked.length} characters you haven’t unlocked yet (tagged <span class="clock">locked</span>) — costed from G1, without the shards to unlock them.` : ""}</div>
     <div class="pcontrols">
       <input id="gsearch" placeholder="search unit…" autocomplete="off">
       <div class="seg2" id="gmode"><button data-m="asm" class="on">Assembled</button><button data-m="raw">Raw salvage</button></div>
@@ -451,7 +464,7 @@ async function renderPlanner(chars, code){
       .sort((a,b)=> (plan.has(b.b)?1:0)-(plan.has(a.b)?1:0) || a.n.localeCompare(b.n));
     unitsEl.innerHTML = list.map(u => {
       const on = plan.has(u.b);
-      const cur = `${u.r}★ G${u.g}${u.rt?' R'+u.rt:''}`;
+      const cur = u.locked ? '<span class="clock">locked</span>' : `${u.r}★ G${u.g}${u.rt?' R'+u.rt:''}`;
       let summ = "";
       if (on){ const t=unitNeed(u); const gc=sumVals(t.gear), rc=sumVals(t.relic);
         summ = gc+rc===0 ? '<span class="done">✓ met</span>'
@@ -468,7 +481,7 @@ async function renderPlanner(chars, code){
     unitsEl.querySelectorAll(".crow").forEach(row => {
       const b = row.dataset.b;
       row.querySelector(".cb").onchange = e => {
-        if (e.target.checked) plan.set(b, "next"); else plan.delete(b);
+        if (e.target.checked) plan.set(b, byId[b].locked ? "r7" : "next"); else plan.delete(b);   // locked: straight to G13 R7
         drawUnits(); drawTotal();
       };
       const sel = row.querySelector(".ctgt");
