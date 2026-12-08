@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T10:35:34.1098236Z",
+  "generated": "2026-12-08T03:33:00.4575115Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -285,12 +285,12 @@
         },
         {
           "team": "Queen Amidala",
-          "player": "Vibara",
+          "player": "MrKrol",
           "filler": true
         },
         {
           "team": "Queen Amidala",
-          "player": "MrKrol",
+          "player": "Vibara",
           "filler": true
         },
         {
@@ -481,12 +481,12 @@
         {
           "team": "Home One",
           "player": "Vibara",
-          "score": 4048678
+          "score": 4048699
         },
         {
           "team": "Home One",
           "player": "Eytanobi",
-          "score": 3970210
+          "score": 3971945
         },
         {
           "team": "Home One",
@@ -511,7 +511,7 @@
         {
           "team": "Home One",
           "player": "DAVE115",
-          "score": 3425573
+          "score": 3424157
         },
         {
           "team": "Home One",
@@ -521,12 +521,12 @@
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2810920
+          "score": 2811452
         },
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2665312
+          "score": 2671361
         },
         {
           "team": "Home One",
@@ -556,12 +556,17 @@
         {
           "team": "Home One",
           "player": "BlastBomber",
-          "score": 2338888
+          "score": 2350866
         },
         {
           "team": "Home One",
           "player": "CDave",
           "score": 2337474
+        },
+        {
+          "team": "Home One",
+          "player": "The Omega",
+          "score": 2309263
         },
         {
           "team": "Home One",
@@ -572,11 +577,6 @@
           "team": "Profundity",
           "player": "Matt The Radar Technician",
           "score": 2298077
-        },
-        {
-          "team": "Home One",
-          "player": "The Omega",
-          "score": 2291349
         },
         {
           "team": "Home One",
@@ -591,7 +591,7 @@
         {
           "team": "Home One",
           "player": "Adrian",
-          "score": 2089083
+          "score": 2088474
         }
       ],
       "note": ""
@@ -675,6 +675,11 @@
         },
         {
           "team": "Dark Trooper Moff Gideon",
+          "player": "MrKrol",
+          "filler": true
+        },
+        {
+          "team": "Dark Trooper Moff Gideon",
           "player": "Eytanobi",
           "filler": true
         },
@@ -705,22 +710,17 @@
         },
         {
           "team": "Sith Triumvirate",
-          "player": "Vibara",
-          "filler": true
-        },
-        {
-          "team": "Sith Triumvirate",
           "player": "MrKrol",
           "filler": true
         },
         {
           "team": "Sith Triumvirate",
-          "player": "TOMER",
+          "player": "Vibara",
           "filler": true
         },
         {
           "team": "Sith Triumvirate",
-          "player": "CDave",
+          "player": "TOMER",
           "filler": true
         }
       ],
@@ -728,6 +728,11 @@
     },
     "mbb": {
       "units": [
+        {
+          "team": "Sith Triumvirate",
+          "player": "CDave",
+          "filler": true
+        },
         {
           "team": "Sith Triumvirate",
           "player": "Eytanobi",
@@ -825,12 +830,12 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
-          "player": "Vibara",
+          "player": "MrKrol",
           "filler": true
         },
         {
           "team": "Carth with Zaalbar Omicron",
-          "player": "MrKrol",
+          "player": "Vibara",
           "filler": true
         },
         {
@@ -846,11 +851,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "Mol Eliza",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "DarthMalgus",
           "filler": true
         }
       ],
@@ -871,22 +871,22 @@
         {
           "team": "Chimaera",
           "player": "Vibara",
-          "score": 4048678
+          "score": 4048699
         },
         {
           "team": "Endurance",
           "player": "Vibara",
-          "score": 4048678
+          "score": 4048699
         },
         {
           "team": "Chimaera",
           "player": "Eytanobi",
-          "score": 3970210
+          "score": 3971945
         },
         {
           "team": "Endurance",
           "player": "Eytanobi",
-          "score": 3970210
+          "score": 3971945
         },
         {
           "team": "Chimaera",
@@ -931,12 +931,12 @@
         {
           "team": "Chimaera",
           "player": "DAVE115",
-          "score": 3425573
+          "score": 3424157
         },
         {
           "team": "Endurance",
           "player": "DAVE115",
-          "score": 3425573
+          "score": 3424157
         },
         {
           "team": "Chimaera",
@@ -951,22 +951,22 @@
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2810920
+          "score": 2811452
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2810920
+          "score": 2811452
         },
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2665312
+          "score": 2671361
         },
         {
           "team": "Endurance",
           "player": "Тай",
-          "score": 2665312
+          "score": 2671361
         },
         {
           "team": "Chimaera",
@@ -1054,9 +1054,24 @@
           "weak": true
         },
         {
+          "team": "Great Mothers",
+          "player": "Nyaus",
+          "weak": true
+        },
+        {
+          "team": "Captain Rex Phoenix",
+          "player": "Lukypro30",
+          "weak": true
+        },
+        {
           "team": "Captain Rex Phoenix",
           "player": "Hersh Bathens",
           "weak": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "DarthMalgus",
+          "filler": true
         },
         {
           "team": "Carth with Zaalbar Omicron",
@@ -1096,21 +1111,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "Eytanobi",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Itsmemario",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "RoastMyChestnuts",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "NeonZombie",
           "filler": true
         }
       ],
@@ -1184,6 +1184,31 @@
           "weak": true
         },
         {
+          "team": "Captain Rex Phoenix",
+          "player": "Nyaus",
+          "weak": true
+        },
+        {
+          "team": "Bad Batch",
+          "player": "Lukypro30",
+          "weak": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "Itsmemario",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "RoastMyChestnuts",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "NeonZombie",
+          "filler": true
+        },
+        {
           "team": "Carth with Zaalbar Omicron",
           "player": "The Omega",
           "filler": true
@@ -1195,12 +1220,12 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
-          "player": "Забулдыга",
+          "player": "zohar",
           "filler": true
         },
         {
           "team": "Carth with Zaalbar Omicron",
-          "player": "zohar",
+          "player": "Забулдыга",
           "filler": true
         },
         {
@@ -1216,31 +1241,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "Jerome Willem",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "GabiZK90",
-          "filler": true
-        },
-        {
-          "team": "Commander Luke Skywalker",
-          "player": "The Omega",
-          "filler": true
-        },
-        {
-          "team": "Commander Luke Skywalker",
-          "player": "Henry",
-          "filler": true
-        },
-        {
-          "team": "Commander Luke Skywalker",
-          "player": "Jerome Willem",
-          "filler": true
-        },
-        {
-          "team": "Commander Luke Skywalker",
-          "player": "Chewwy29",
           "filler": true
         }
       ],
