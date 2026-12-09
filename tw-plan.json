@@ -1,10 +1,18 @@
 {
-  "generated": "2026-12-08T10:35:34.9299306Z",
+  "generated": "2026-12-09T06:36:40.2997414Z",
   "slots": 25,
   "absent": [],
   "short": [
     {
+      "name": "Sergey",
+      "squads": 0
+    },
+    {
       "name": "Hersh Bathens",
+      "squads": 1
+    },
+    {
+      "name": "AviBrat",
       "squads": 1
     }
   ],
@@ -496,7 +504,7 @@
         {
           "team": "Home One",
           "player": "EW",
-          "score": 3811296
+          "score": 3811731
         },
         {
           "team": "Home One",
@@ -511,12 +519,12 @@
         {
           "team": "Home One",
           "player": "DAVE115",
-          "score": 3427946
+          "score": 3430815
         },
         {
           "team": "Home One",
           "player": "Itsmemario",
-          "score": 3142835
+          "score": 3165787
         },
         {
           "team": "Home One",
@@ -526,7 +534,7 @@
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2671361
+          "score": 2671415
         },
         {
           "team": "Home One",
@@ -545,28 +553,28 @@
         },
         {
           "team": "Home One",
+          "player": "BlastBomber",
+          "score": 2380892
+        },
+        {
+          "team": "Home One",
           "player": "RoastMyChestnuts",
           "score": 2373640
         },
         {
           "team": "Home One",
           "player": "Javin Vigil",
-          "score": 2359997
-        },
-        {
-          "team": "Home One",
-          "player": "BlastBomber",
-          "score": 2350866
+          "score": 2360145
         },
         {
           "team": "Home One",
           "player": "CDave",
-          "score": 2337474
+          "score": 2337687
         },
         {
           "team": "Home One",
           "player": "The Omega",
-          "score": 2299806
+          "score": 2321596
         },
         {
           "team": "Home One",
@@ -586,12 +594,12 @@
         {
           "team": "Home One",
           "player": "Jerome Willem",
-          "score": 2100531
+          "score": 2108719
         },
         {
           "team": "Home One",
           "player": "Adrian",
-          "score": 2088474
+          "score": 2093783
         }
       ],
       "note": ""
@@ -901,12 +909,12 @@
         {
           "team": "Chimaera",
           "player": "EW",
-          "score": 3811296
+          "score": 3811731
         },
         {
           "team": "Endurance",
           "player": "EW",
-          "score": 3811296
+          "score": 3811731
         },
         {
           "team": "Chimaera",
@@ -931,22 +939,22 @@
         {
           "team": "Chimaera",
           "player": "DAVE115",
-          "score": 3427946
+          "score": 3430815
         },
         {
           "team": "Endurance",
           "player": "DAVE115",
-          "score": 3427946
+          "score": 3430815
         },
         {
           "team": "Chimaera",
           "player": "Itsmemario",
-          "score": 3142835
+          "score": 3165787
         },
         {
           "team": "Endurance",
           "player": "Itsmemario",
-          "score": 3142835
+          "score": 3165787
         },
         {
           "team": "Chimaera",
@@ -961,12 +969,12 @@
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2671361
+          "score": 2671415
         },
         {
           "team": "Endurance",
           "player": "Тай",
-          "score": 2671361
+          "score": 2671415
         },
         {
           "team": "Chimaera",
@@ -1004,7 +1012,7 @@
           "weak": true
         },
         {
-          "team": "Sith Triumvirate",
+          "team": "Great Mothers",
           "player": "Yarael Poof",
           "weak": true
         },
@@ -1064,6 +1072,11 @@
           "weak": true
         },
         {
+          "team": "Bad Batch V2",
+          "player": "Mol Elizo",
+          "weak": true
+        },
+        {
           "team": "Captain Rex Phoenix",
           "player": "Hersh Bathens",
           "weak": true
@@ -1090,6 +1103,11 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
+          "player": "Theduke321",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
           "player": "жало",
           "filler": true
         },
@@ -1101,16 +1119,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "Squaredevil",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "CDave",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "DeathlessKing",
           "filler": true
         }
       ],
@@ -1129,13 +1137,13 @@
           "weak": true
         },
         {
-          "team": "Great Mothers",
-          "player": "Yarael Poof",
+          "team": "Sith Triumvirate",
+          "player": "BlastBomber",
           "weak": true
         },
         {
           "team": "Sith Triumvirate",
-          "player": "BlastBomber",
+          "player": "Yarael Poof",
           "weak": true
         },
         {
@@ -1164,7 +1172,7 @@
           "weak": true
         },
         {
-          "team": "Carth with Zaalbar Omicron",
+          "team": "Sith Triumvirate",
           "player": "Theduke321",
           "weak": true
         },
@@ -1194,6 +1202,26 @@
           "weak": true
         },
         {
+          "team": "Captain Rex Phoenix",
+          "player": "Mol Elizo",
+          "weak": true
+        },
+        {
+          "team": "Captain Rex Phoenix",
+          "player": "AviBrat",
+          "weak": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "CDave",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "DeathlessKing",
+          "filler": true
+        },
+        {
           "team": "Carth with Zaalbar Omicron",
           "player": "Eytanobi",
           "filler": true
@@ -1221,26 +1249,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "Javin Vigil",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "zohar",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Забулдыга",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Matt The Radar Technician",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "FallenProphett",
           "filler": true
         }
       ],
