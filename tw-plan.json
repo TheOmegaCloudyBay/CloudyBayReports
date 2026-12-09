@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T06:36:40.2997414Z",
+  "generated": "2026-12-09T10:38:07.6128572Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -514,12 +514,12 @@
         {
           "team": "Home One",
           "player": "TOMER",
-          "score": 3470342
+          "score": 3474125
         },
         {
           "team": "Home One",
           "player": "DAVE115",
-          "score": 3430815
+          "score": 3430203
         },
         {
           "team": "Home One",
@@ -554,7 +554,7 @@
         {
           "team": "Home One",
           "player": "BlastBomber",
-          "score": 2380892
+          "score": 2383248
         },
         {
           "team": "Home One",
@@ -929,22 +929,22 @@
         {
           "team": "Chimaera",
           "player": "TOMER",
-          "score": 3470342
+          "score": 3474125
         },
         {
           "team": "Endurance",
           "player": "TOMER",
-          "score": 3470342
+          "score": 3474125
         },
         {
           "team": "Chimaera",
           "player": "DAVE115",
-          "score": 3430815
+          "score": 3430203
         },
         {
           "team": "Endurance",
           "player": "DAVE115",
-          "score": 3430815
+          "score": 3430203
         },
         {
           "team": "Chimaera",
