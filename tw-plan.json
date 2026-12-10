@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T06:38:36.6641931Z",
+  "generated": "2026-12-10T10:48:33.8317922Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -554,7 +554,7 @@
         {
           "team": "Home One",
           "player": "BlastBomber",
-          "score": 2383370
+          "score": 2387929
         },
         {
           "team": "Home One",
@@ -1052,6 +1052,11 @@
           "weak": true
         },
         {
+          "team": "Nightsisters",
+          "player": "Elite Pineapple",
+          "weak": true
+        },
+        {
           "team": "Great Mothers",
           "player": "ת ימע",
           "weak": true
@@ -1114,11 +1119,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "Squaredevil",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "CDave",
           "filler": true
         }
       ],
@@ -1183,6 +1183,11 @@
         },
         {
           "team": "Captain Rex Phoenix",
+          "player": "Elite Pineapple",
+          "weak": true
+        },
+        {
+          "team": "Captain Rex Phoenix",
           "player": "ת ימע",
           "weak": true
         },
@@ -1205,6 +1210,11 @@
           "team": "Captain Rex Phoenix",
           "player": "AviBrat",
           "weak": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "CDave",
+          "filler": true
         },
         {
           "team": "Carth with Zaalbar Omicron",
@@ -1239,16 +1249,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "Javin Vigil",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "zohar",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Забулдыга",
           "filler": true
         }
       ],
