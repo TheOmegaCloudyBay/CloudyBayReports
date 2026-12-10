@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T03:17:00.9002592Z",
+  "generated": "2026-12-10T06:38:36.6641931Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -489,7 +489,7 @@
         {
           "team": "Home One",
           "player": "Vibara",
-          "score": 4048699
+          "score": 4048997
         },
         {
           "team": "Home One",
@@ -529,7 +529,7 @@
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2823539
+          "score": 2823904
         },
         {
           "team": "Home One",
@@ -723,12 +723,12 @@
         },
         {
           "team": "Sith Triumvirate",
-          "player": "MrKrol",
+          "player": "Vibara",
           "filler": true
         },
         {
           "team": "Sith Triumvirate",
-          "player": "Vibara",
+          "player": "MrKrol",
           "filler": true
         }
       ],
@@ -879,12 +879,12 @@
         {
           "team": "Chimaera",
           "player": "Vibara",
-          "score": 4048699
+          "score": 4048997
         },
         {
           "team": "Endurance",
           "player": "Vibara",
-          "score": 4048699
+          "score": 4048997
         },
         {
           "team": "Chimaera",
@@ -959,12 +959,12 @@
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2823539
+          "score": 2823904
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2823539
+          "score": 2823904
         },
         {
           "team": "Chimaera",
@@ -1068,7 +1068,7 @@
         },
         {
           "team": "Bad Batch V2",
-          "player": "Mol Elizo",
+          "player": "shai",
           "weak": true
         },
         {
@@ -1198,7 +1198,7 @@
         },
         {
           "team": "Captain Rex Phoenix",
-          "player": "Mol Elizo",
+          "player": "shai",
           "weak": true
         },
         {
