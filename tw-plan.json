@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T14:35:58.2021406Z",
+  "generated": "2026-12-12T03:01:48.7233620Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -203,6 +203,10 @@
           "player": "Eytanobi"
         },
         {
+          "team": "Dr. Aphra",
+          "player": "Squaredevil"
+        },
+        {
           "team": "Carth with Zaalbar Omicron",
           "player": "somo4"
         },
@@ -217,16 +221,16 @@
         {
           "team": "Commander Luke Skywalker",
           "player": "NeonZombie"
-        },
-        {
-          "team": "Commander Luke Skywalker",
-          "player": "CDave"
         }
       ],
       "note": "Galactic Legends: Jabba the Hutt (6), Sith Eternal Emperor (6)"
     },
     "mft": {
       "units": [
+        {
+          "team": "Commander Luke Skywalker",
+          "player": "CDave"
+        },
         {
           "team": "Commander Luke Skywalker",
           "player": "DarthMalgus"
@@ -330,17 +334,17 @@
           "team": "Taron Malicos",
           "player": "Eytanobi",
           "filler": true
-        },
-        {
-          "team": "Taron Malicos",
-          "player": "TOMER",
-          "filler": true
         }
       ],
       "note": ""
     },
     "mfb": {
       "units": [
+        {
+          "team": "Taron Malicos",
+          "player": "TOMER",
+          "filler": true
+        },
         {
           "team": "Taron Malicos",
           "player": "MrKrol",
@@ -460,11 +464,6 @@
           "team": "Great Mothers",
           "player": "The Omega",
           "filler": true
-        },
-        {
-          "team": "Great Mothers",
-          "player": "MrKrol",
-          "filler": true
         }
       ],
       "note": ""
@@ -519,12 +518,12 @@
         {
           "team": "Home One",
           "player": "Itsmemario",
-          "score": 3165787
+          "score": 3170817
         },
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2825992
+          "score": 2832528
         },
         {
           "team": "Home One",
@@ -569,7 +568,7 @@
         {
           "team": "Home One",
           "player": "The Omega",
-          "score": 2316337
+          "score": 2309790
         },
         {
           "team": "Home One",
@@ -594,13 +593,18 @@
         {
           "team": "Home One",
           "player": "Adrian",
-          "score": 2093840
+          "score": 2095119
         }
       ],
       "note": ""
     },
     "mbt": {
       "units": [
+        {
+          "team": "Great Mothers",
+          "player": "MrKrol",
+          "filler": true
+        },
         {
           "team": "Great Mothers",
           "player": "CDave",
@@ -720,17 +724,17 @@
           "team": "Sith Triumvirate",
           "player": "Matt The Radar Technician",
           "filler": true
-        },
-        {
-          "team": "Sith Triumvirate",
-          "player": "морфей",
-          "filler": true
         }
       ],
       "note": ""
     },
     "mbb": {
       "units": [
+        {
+          "team": "Sith Triumvirate",
+          "player": "морфей",
+          "filler": true
+        },
         {
           "team": "Sith Triumvirate",
           "player": "Vibara",
@@ -842,11 +846,6 @@
           "filler": true
         },
         {
-          "team": "Dr. Aphra",
-          "player": "Squaredevil",
-          "filler": true
-        },
-        {
           "team": "Carth with Zaalbar Omicron",
           "player": "морфей",
           "filler": true
@@ -944,22 +943,22 @@
         {
           "team": "Chimaera",
           "player": "Itsmemario",
-          "score": 3165787
+          "score": 3170817
         },
         {
           "team": "Endurance",
           "player": "Itsmemario",
-          "score": 3165787
+          "score": 3170817
         },
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2825992
+          "score": 2832528
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2825992
+          "score": 2832528
         },
         {
           "team": "Chimaera",
