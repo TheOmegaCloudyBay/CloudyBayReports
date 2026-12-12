@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T10:35:52.2802096Z",
+  "generated": "2026-12-12T14:36:38.5640232Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -483,7 +483,7 @@
         {
           "team": "Home One",
           "player": "Vibara",
-          "score": 4048997
+          "score": 4059026
         },
         {
           "team": "Home One",
@@ -552,6 +552,11 @@
         },
         {
           "team": "Home One",
+          "player": "Jerome Willem",
+          "score": 2376711
+        },
+        {
+          "team": "Home One",
           "player": "RoastMyChestnuts",
           "score": 2373640
         },
@@ -584,11 +589,6 @@
           "team": "Home One",
           "player": "Mol Eliza",
           "score": 2285915
-        },
-        {
-          "team": "Home One",
-          "player": "Jerome Willem",
-          "score": 2106232
         },
         {
           "team": "Home One",
@@ -852,7 +852,7 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
-          "player": "MrKrol",
+          "player": "Vibara",
           "filler": true
         }
       ],
@@ -873,12 +873,12 @@
         {
           "team": "Chimaera",
           "player": "Vibara",
-          "score": 4048997
+          "score": 4059026
         },
         {
           "team": "Endurance",
           "player": "Vibara",
-          "score": 4048997
+          "score": 4059026
         },
         {
           "team": "Chimaera",
@@ -1082,7 +1082,7 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
-          "player": "Vibara",
+          "player": "MrKrol",
           "filler": true
         },
         {
@@ -1102,17 +1102,17 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
+          "player": "Jerome Willem",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
           "player": "DarthMalgus",
           "filler": true
         },
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "4L1V3 2 THR1V3",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Ven of Thila",
           "filler": true
         }
       ],
@@ -1212,6 +1212,11 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
+          "player": "Ven of Thila",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
           "player": "Theduke321",
           "filler": true
         },
@@ -1238,11 +1243,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "CDave",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "DeathlessKing",
           "filler": true
         }
       ],
