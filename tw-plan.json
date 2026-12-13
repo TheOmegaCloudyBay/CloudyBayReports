@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T14:36:01.0205281Z",
+  "generated": "2026-12-13T18:35:42.7028716Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -523,7 +523,7 @@
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2672832
+          "score": 2676513
         },
         {
           "team": "Home One",
@@ -568,7 +568,7 @@
         {
           "team": "Home One",
           "player": "The Omega",
-          "score": 2313395
+          "score": 2309561
         },
         {
           "team": "Home One",
@@ -588,7 +588,7 @@
         {
           "team": "Home One",
           "player": "Adrian",
-          "score": 2095119
+          "score": 2141509
         }
       ],
       "note": ""
@@ -958,12 +958,12 @@
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2672832
+          "score": 2676513
         },
         {
           "team": "Endurance",
           "player": "Тай",
-          "score": 2672832
+          "score": 2676513
         },
         {
           "team": "Chimaera",
@@ -1006,7 +1006,7 @@
           "weak": true
         },
         {
-          "team": "General Skywalker 501st",
+          "team": "Great Mothers",
           "player": "Diego",
           "weak": true
         },
@@ -1131,13 +1131,13 @@
           "weak": true
         },
         {
-          "team": "Great Mothers",
-          "player": "Diego",
+          "team": "Commander Luke Skywalker",
+          "player": "Adrian",
           "weak": true
         },
         {
-          "team": "Commander Luke Skywalker",
-          "player": "Adrian",
+          "team": "General Skywalker 501st",
+          "player": "Diego",
           "weak": true
         },
         {
