@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T22:35:48.7339473Z",
+  "generated": "2026-12-14T02:35:30.6290659Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -74,6 +74,10 @@
           "player": "Jchiodo"
         },
         {
+          "team": "Baylan Skoll",
+          "player": "Chewwy29"
+        },
+        {
           "team": "Bo Katan (Mand'alor)",
           "player": "DAVE115"
         },
@@ -108,10 +112,6 @@
         {
           "team": "Great Mothers",
           "player": "RoastMyChestnuts"
-        },
-        {
-          "team": "Great Mothers",
-          "player": "Matt The Radar Technician"
         }
       ],
       "note": "Galactic Legends: Jedi Master Kenobi (5), Lord Vader (DS Clones) (4), Rey (3)"
@@ -168,6 +168,10 @@
         },
         {
           "team": "Great Mothers",
+          "player": "Matt The Radar Technician"
+        },
+        {
+          "team": "Great Mothers",
           "player": "Henry"
         },
         {
@@ -213,16 +217,16 @@
         {
           "team": "Commander Luke Skywalker",
           "player": "Vibara"
-        },
-        {
-          "team": "Commander Luke Skywalker",
-          "player": "Itsmemario"
         }
       ],
       "note": "Galactic Legends: Jabba the Hutt (6), Sith Eternal Emperor (6)"
     },
     "mft": {
       "units": [
+        {
+          "team": "Commander Luke Skywalker",
+          "player": "Itsmemario"
+        },
         {
           "team": "Commander Luke Skywalker",
           "player": "NeonZombie"
@@ -324,17 +328,17 @@
           "team": "Queen Amidala",
           "player": "DAVE115",
           "filler": true
-        },
-        {
-          "team": "Taron Malicos",
-          "player": "Vibara",
-          "filler": true
         }
       ],
       "note": ""
     },
     "mfb": {
       "units": [
+        {
+          "team": "Taron Malicos",
+          "player": "Vibara",
+          "filler": true
+        },
         {
           "team": "Taron Malicos",
           "player": "Eytanobi",
@@ -418,11 +422,6 @@
         {
           "team": "Tuskens",
           "player": "Squaredevil",
-          "filler": true
-        },
-        {
-          "team": "Baylan Skoll",
-          "player": "Chewwy29",
           "filler": true
         },
         {
@@ -518,12 +517,12 @@
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2832528
+          "score": 2832859
         },
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2676513
+          "score": 2678806
         },
         {
           "team": "Home One",
@@ -588,7 +587,7 @@
         {
           "team": "Home One",
           "player": "Adrian",
-          "score": 2141509
+          "score": 2142627
         }
       ],
       "note": ""
@@ -948,22 +947,22 @@
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2832528
+          "score": 2832859
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2832528
+          "score": 2832859
         },
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2676513
+          "score": 2678806
         },
         {
           "team": "Endurance",
           "player": "Тай",
-          "score": 2676513
+          "score": 2678806
         },
         {
           "team": "Chimaera",
