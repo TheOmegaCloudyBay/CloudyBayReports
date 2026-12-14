@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T06:36:19.3041580Z",
+  "generated": "2026-12-14T10:37:55.5978550Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -562,12 +562,12 @@
         {
           "team": "Home One",
           "player": "CDave",
-          "score": 2343552
+          "score": 2346387
         },
         {
           "team": "Home One",
           "player": "The Omega",
-          "score": 2306514
+          "score": 2305652
         },
         {
           "team": "Home One",
@@ -1030,6 +1030,11 @@
           "weak": true
         },
         {
+          "team": "Great Mothers",
+          "player": "Ajar",
+          "weak": true
+        },
+        {
           "team": "Nightsisters",
           "player": "Elite Pineapple",
           "weak": true
@@ -1103,11 +1108,6 @@
           "team": "Carth with Zaalbar Omicron",
           "player": "4L1V3 2 THR1V3",
           "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Ven of Thila",
-          "filler": true
         }
       ],
       "note": ""
@@ -1160,6 +1160,11 @@
           "weak": true
         },
         {
+          "team": "Sith Triumvirate",
+          "player": "Ajar",
+          "weak": true
+        },
+        {
           "team": "Captain Rex Phoenix",
           "player": "Elite Pineapple",
           "weak": true
@@ -1196,6 +1201,11 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
+          "player": "Ven of Thila",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
           "player": "Theduke321",
           "filler": true
         },
@@ -1227,16 +1237,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "DeathlessKing",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Eytanobi",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Itsmemario",
           "filler": true
         }
       ],
