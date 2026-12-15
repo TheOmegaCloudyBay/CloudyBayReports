@@ -1,13 +1,8 @@
 {
-  "generated": "2026-12-15T02:35:53.2457536Z",
+  "generated": "2026-12-15T06:35:34.3405210Z",
   "slots": 25,
   "absent": [],
-  "short": [
-    {
-      "name": "Sergey",
-      "squads": 0
-    }
-  ],
+  "short": [],
   "dropped": 0,
   "note": "Plan — Galactic Legends split between the front zones, then our best defense teams, best in front. Every member has at least 2 placements (a fleet counts).",
   "zones": {
