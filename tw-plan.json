@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T18:02:36.1073438Z",
+  "generated": "2026-12-16T22:35:34.7970879Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -505,7 +505,7 @@
         {
           "team": "Home One",
           "player": "DAVE115",
-          "score": 3469647
+          "score": 3470299
         },
         {
           "team": "Home One",
@@ -520,12 +520,12 @@
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2837275
+          "score": 2838467
         },
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2685890
+          "score": 2686079
         },
         {
           "team": "Home One",
@@ -925,12 +925,12 @@
         {
           "team": "Chimaera",
           "player": "DAVE115",
-          "score": 3469647
+          "score": 3470299
         },
         {
           "team": "Endurance",
           "player": "DAVE115",
-          "score": 3469647
+          "score": 3470299
         },
         {
           "team": "Chimaera",
@@ -955,22 +955,22 @@
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2837275
+          "score": 2838467
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2837275
+          "score": 2838467
         },
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2685890
+          "score": 2686079
         },
         {
           "team": "Endurance",
           "player": "Тай",
-          "score": 2685890
+          "score": 2686079
         },
         {
           "team": "Chimaera",
@@ -1059,12 +1059,12 @@
         },
         {
           "team": "Captain Rex Phoenix",
-          "player": "Hersh Bathens",
+          "player": "Alex",
           "weak": true
         },
         {
           "team": "Captain Rex Phoenix",
-          "player": "Alex",
+          "player": "Hersh Bathens",
           "weak": true
         },
         {
@@ -1188,13 +1188,13 @@
           "weak": true
         },
         {
-          "team": "Captain Phasma",
-          "player": "Hersh Bathens",
+          "team": "Geonosians",
+          "player": "Alex",
           "weak": true
         },
         {
-          "team": "Geonosians",
-          "player": "Alex",
+          "team": "Captain Phasma",
+          "player": "Hersh Bathens",
           "weak": true
         },
         {
