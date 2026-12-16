@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T06:36:35.7784906Z",
+  "generated": "2026-12-16T10:35:32.9660091Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -480,7 +480,7 @@
         {
           "team": "Home One",
           "player": "Eytanobi",
-          "score": 3972656
+          "score": 3972663
         },
         {
           "team": "Home One",
@@ -515,7 +515,7 @@
         {
           "team": "Home One",
           "player": "Darthibryxx",
-          "score": 3014112
+          "score": 3014180
         },
         {
           "team": "Home One",
@@ -585,7 +585,7 @@
         {
           "team": "Home One",
           "player": "Mol Eliza",
-          "score": 2285915
+          "score": 2293427
         }
       ],
       "note": ""
@@ -875,12 +875,12 @@
         {
           "team": "Chimaera",
           "player": "Eytanobi",
-          "score": 3972656
+          "score": 3972663
         },
         {
           "team": "Endurance",
           "player": "Eytanobi",
-          "score": 3972656
+          "score": 3972663
         },
         {
           "team": "Chimaera",
@@ -945,12 +945,12 @@
         {
           "team": "Chimaera",
           "player": "Darthibryxx",
-          "score": 3014112
+          "score": 3014180
         },
         {
           "team": "Endurance",
           "player": "Darthibryxx",
-          "score": 3014112
+          "score": 3014180
         },
         {
           "team": "Chimaera",
