@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T10:35:32.9660091Z",
+  "generated": "2026-12-16T18:02:36.1073438Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -490,7 +490,7 @@
         {
           "team": "Home One",
           "player": "EW",
-          "score": 3811731
+          "score": 3820078
         },
         {
           "team": "Home One",
@@ -525,7 +525,7 @@
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2684542
+          "score": 2685890
         },
         {
           "team": "Home One",
@@ -570,7 +570,7 @@
         {
           "team": "Home One",
           "player": "The Omega",
-          "score": 2325807
+          "score": 2329134
         },
         {
           "team": "Home One",
@@ -895,12 +895,12 @@
         {
           "team": "Chimaera",
           "player": "EW",
-          "score": 3811731
+          "score": 3820078
         },
         {
           "team": "Endurance",
           "player": "EW",
-          "score": 3811731
+          "score": 3820078
         },
         {
           "team": "Chimaera",
@@ -965,12 +965,12 @@
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2684542
+          "score": 2685890
         },
         {
           "team": "Endurance",
           "player": "Тай",
-          "score": 2684542
+          "score": 2685890
         },
         {
           "team": "Chimaera",
