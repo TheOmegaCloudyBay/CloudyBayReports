@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T22:35:34.7970879Z",
+  "generated": "2026-12-17T02:35:35.6446083Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -1033,6 +1033,11 @@
           "weak": true
         },
         {
+          "team": "Captain Rex Phoenix",
+          "player": "Alex",
+          "weak": true
+        },
+        {
           "team": "Nightsisters",
           "player": "Elite Pineapple",
           "weak": true
@@ -1055,11 +1060,6 @@
         {
           "team": "Bad Batch V2",
           "player": "shai",
-          "weak": true
-        },
-        {
-          "team": "Captain Rex Phoenix",
-          "player": "Alex",
           "weak": true
         },
         {
@@ -1163,6 +1163,11 @@
           "weak": true
         },
         {
+          "team": "Geonosians",
+          "player": "Alex",
+          "weak": true
+        },
+        {
           "team": "Captain Rex Phoenix",
           "player": "Elite Pineapple",
           "weak": true
@@ -1185,11 +1190,6 @@
         {
           "team": "Captain Rex Phoenix",
           "player": "shai",
-          "weak": true
-        },
-        {
-          "team": "Geonosians",
-          "player": "Alex",
           "weak": true
         },
         {
