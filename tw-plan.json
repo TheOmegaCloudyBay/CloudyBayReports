@@ -1,13 +1,8 @@
 {
-  "generated": "2026-12-17T02:35:35.6446083Z",
+  "generated": "2026-12-17T06:36:46.3732164Z",
   "slots": 25,
   "absent": [],
-  "short": [
-    {
-      "name": "Sergey",
-      "squads": 0
-    }
-  ],
+  "short": [],
   "dropped": 0,
   "note": "Plan — Galactic Legends split between the front zones, then our best defense teams, best in front. Every member has at least 2 placements (a fleet counts).",
   "zones": {
@@ -525,7 +520,7 @@
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2686079
+          "score": 2686289
         },
         {
           "team": "Home One",
@@ -535,7 +530,7 @@
         {
           "team": "Home One",
           "player": "Jchiodo",
-          "score": 2486020
+          "score": 2486943
         },
         {
           "team": "Home One",
@@ -965,12 +960,12 @@
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2686079
+          "score": 2686289
         },
         {
           "team": "Endurance",
           "player": "Тай",
-          "score": 2686079
+          "score": 2686289
         },
         {
           "team": "Chimaera",
