@@ -1,13 +1,8 @@
 {
-  "generated": "2026-12-18T16:11:39.3949744Z",
+  "generated": "2026-12-18T20:12:39.9483346Z",
   "slots": 25,
   "absent": [],
-  "short": [
-    {
-      "name": "Sergey",
-      "squads": 0
-    }
-  ],
+  "short": [],
   "dropped": 0,
   "note": "Plan — Galactic Legends split between the front zones, then our best defense teams, best in front. Every member has at least 2 placements (a fleet counts).",
   "zones": {
@@ -524,7 +519,7 @@
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2686289
+          "score": 2688010
         },
         {
           "team": "Home One",
@@ -569,7 +564,7 @@
         {
           "team": "Home One",
           "player": "The Omega",
-          "score": 2345075
+          "score": 2348167
         },
         {
           "team": "Home One",
@@ -964,12 +959,12 @@
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2686289
+          "score": 2688010
         },
         {
           "team": "Endurance",
           "player": "Тай",
-          "score": 2686289
+          "score": 2688010
         },
         {
           "team": "Chimaera",
@@ -1024,6 +1019,11 @@
         {
           "team": "Great Mothers",
           "player": "Theduke321",
+          "weak": true
+        },
+        {
+          "team": "General Skywalker 501st",
+          "player": "AnakinSkywalker",
           "weak": true
         },
         {
@@ -1100,11 +1100,6 @@
           "team": "Carth with Zaalbar Omicron",
           "player": "Darthibryxx",
           "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "морфей",
-          "filler": true
         }
       ],
       "note": ""
@@ -1157,6 +1152,11 @@
           "weak": true
         },
         {
+          "team": "Enoch Imperial Remnants",
+          "player": "AnakinSkywalker",
+          "weak": true
+        },
+        {
           "team": "Sith Triumvirate",
           "player": "Ajar",
           "weak": true
@@ -1198,6 +1198,11 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
+          "player": "морфей",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
           "player": "MrKrol",
           "filler": true
         },
@@ -1224,16 +1229,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "Jerome Willem",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "DarthMalgus",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "4L1V3 2 THR1V3",
           "filler": true
         }
       ],
