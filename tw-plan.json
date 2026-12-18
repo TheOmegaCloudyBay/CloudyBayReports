@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T06:50:00.9264869Z",
+  "generated": "2026-12-18T12:13:05.2030216Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -514,7 +514,7 @@
         {
           "team": "Home One",
           "player": "Darthibryxx",
-          "score": 3017310
+          "score": 3019380
         },
         {
           "team": "Home One",
@@ -564,7 +564,7 @@
         {
           "team": "Home One",
           "player": "CDave",
-          "score": 2346387
+          "score": 2357659
         },
         {
           "team": "Home One",
@@ -944,12 +944,12 @@
         {
           "team": "Chimaera",
           "player": "Darthibryxx",
-          "score": 3017310
+          "score": 3019380
         },
         {
           "team": "Endurance",
           "player": "Darthibryxx",
-          "score": 3017310
+          "score": 3019380
         },
         {
           "team": "Chimaera",
@@ -1052,16 +1052,6 @@
           "weak": true
         },
         {
-          "team": "Captain Rex Phoenix",
-          "player": "ת ימע",
-          "weak": true
-        },
-        {
-          "team": "Captain Rex Phoenix",
-          "player": "Nyaus",
-          "weak": true
-        },
-        {
           "team": "Bad Batch",
           "player": "Lukypro30",
           "weak": true
@@ -1069,11 +1059,6 @@
         {
           "team": "Captain Rex Phoenix",
           "player": "shai",
-          "weak": true
-        },
-        {
-          "team": "Captain Phasma",
-          "player": "Hersh Bathens",
           "weak": true
         },
         {
@@ -1103,6 +1088,21 @@
         },
         {
           "team": "Dr. Aphra",
+          "player": "MrKrol",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "Darthibryxx",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "морфей",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
           "player": "MrKrol",
           "filler": true
         }
@@ -1177,16 +1177,6 @@
           "weak": true
         },
         {
-          "team": "Great Mothers",
-          "player": "ת ימע",
-          "weak": true
-        },
-        {
-          "team": "Great Mothers",
-          "player": "Nyaus",
-          "weak": true
-        },
-        {
           "team": "Captain Rex Phoenix",
           "player": "Lukypro30",
           "weak": true
@@ -1197,29 +1187,9 @@
           "weak": true
         },
         {
-          "team": "Captain Rex Phoenix",
-          "player": "Hersh Bathens",
-          "weak": true
-        },
-        {
           "team": "Rogue One",
           "player": "AviBrat",
           "weak": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Darthibryxx",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "морфей",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "MrKrol",
-          "filler": true
         },
         {
           "team": "Carth with Zaalbar Omicron",
@@ -1234,6 +1204,36 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "TOMER",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "Mol Eliza",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "Jerome Willem",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "DarthMalgus",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "4L1V3 2 THR1V3",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "Ven of Thila",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "Theduke321",
           "filler": true
         }
       ],
