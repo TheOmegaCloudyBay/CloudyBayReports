@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T12:13:05.2030216Z",
+  "generated": "2026-12-18T16:11:39.3949744Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -464,12 +464,12 @@
         {
           "team": "Home One",
           "player": "MrKrol",
-          "score": 4229652
+          "score": 4231832
         },
         {
           "team": "Profundity",
           "player": "MrKrol",
-          "score": 4229652
+          "score": 4231832
         },
         {
           "team": "Home One",
@@ -514,7 +514,7 @@
         {
           "team": "Home One",
           "player": "Darthibryxx",
-          "score": 3019380
+          "score": 3019449
         },
         {
           "team": "Home One",
@@ -854,12 +854,12 @@
         {
           "team": "Chimaera",
           "player": "MrKrol",
-          "score": 4229652
+          "score": 4231832
         },
         {
           "team": "Endurance",
           "player": "MrKrol",
-          "score": 4229652
+          "score": 4231832
         },
         {
           "team": "Chimaera",
@@ -944,12 +944,12 @@
         {
           "team": "Chimaera",
           "player": "Darthibryxx",
-          "score": 3019380
+          "score": 3019449
         },
         {
           "team": "Endurance",
           "player": "Darthibryxx",
-          "score": 3019380
+          "score": 3019449
         },
         {
           "team": "Chimaera",
@@ -1062,6 +1062,11 @@
           "weak": true
         },
         {
+          "team": "Captain Phasma",
+          "player": "Ani skywalker2498",
+          "weak": true
+        },
+        {
           "team": "Captain Rex Phoenix",
           "player": "AviBrat",
           "weak": true
@@ -1099,11 +1104,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "морфей",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "MrKrol",
           "filler": true
         }
       ],
@@ -1187,9 +1187,19 @@
           "weak": true
         },
         {
+          "team": "Bad Batch",
+          "player": "Ani skywalker2498",
+          "weak": true
+        },
+        {
           "team": "Rogue One",
           "player": "AviBrat",
           "weak": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "MrKrol",
+          "filler": true
         },
         {
           "team": "Carth with Zaalbar Omicron",
@@ -1224,16 +1234,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "4L1V3 2 THR1V3",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Ven of Thila",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Theduke321",
           "filler": true
         }
       ],
