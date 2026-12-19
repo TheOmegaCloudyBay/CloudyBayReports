@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T14:35:35.3909442Z",
+  "generated": "2026-12-19T18:46:23.3300895Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -538,7 +538,7 @@
         {
           "team": "Home One",
           "player": "BlastBomber",
-          "score": 2436598
+          "score": 2439748
         },
         {
           "team": "Home One",
@@ -588,7 +588,7 @@
         {
           "team": "Home One",
           "player": "Adrian",
-          "score": 2145644
+          "score": 2145928
         }
       ],
       "note": ""
