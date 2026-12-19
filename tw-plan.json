@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T18:46:23.3300895Z",
+  "generated": "2026-12-19T22:41:58.2907662Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -468,12 +468,12 @@
         {
           "team": "Home One",
           "player": "MrKrol",
-          "score": 4232182
+          "score": 4232236
         },
         {
           "team": "Profundity",
           "player": "MrKrol",
-          "score": 4232182
+          "score": 4232236
         },
         {
           "team": "Home One",
@@ -523,7 +523,7 @@
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2844218
+          "score": 2846964
         },
         {
           "team": "Home One",
@@ -543,7 +543,7 @@
         {
           "team": "Home One",
           "player": "NeonZombie",
-          "score": 2416309
+          "score": 2434081
         },
         {
           "team": "Home One",
@@ -568,7 +568,7 @@
         {
           "team": "Home One",
           "player": "The Omega",
-          "score": 2348167
+          "score": 2345141
         },
         {
           "team": "Home One",
@@ -858,12 +858,12 @@
         {
           "team": "Chimaera",
           "player": "MrKrol",
-          "score": 4232182
+          "score": 4232236
         },
         {
           "team": "Endurance",
           "player": "MrKrol",
-          "score": 4232182
+          "score": 4232236
         },
         {
           "team": "Chimaera",
@@ -958,12 +958,12 @@
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2844218
+          "score": 2846964
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2844218
+          "score": 2846964
         },
         {
           "team": "Chimaera",
