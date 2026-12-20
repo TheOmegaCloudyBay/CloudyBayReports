@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T14:37:07.4486091Z",
+  "generated": "2026-12-20T18:35:51.4158147Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -204,6 +204,10 @@
         },
         {
           "team": "Dr. Aphra",
+          "player": "MrKrol"
+        },
+        {
+          "team": "Dr. Aphra",
           "player": "Squaredevil"
         },
         {
@@ -213,16 +217,16 @@
         {
           "team": "Commander Luke Skywalker",
           "player": "Vibara"
-        },
-        {
-          "team": "Commander Luke Skywalker",
-          "player": "Darthibryxx"
         }
       ],
       "note": "Galactic Legends: Lord Vader (DS Clones) (3), Rey (3), Sith Eternal Emperor (6)"
     },
     "mft": {
       "units": [
+        {
+          "team": "Commander Luke Skywalker",
+          "player": "Darthibryxx"
+        },
         {
           "team": "Commander Luke Skywalker",
           "player": "Itsmemario"
@@ -323,17 +327,17 @@
           "team": "Queen Amidala",
           "player": "Забулдыга",
           "filler": true
-        },
-        {
-          "team": "Queen Amidala",
-          "player": "DAVE115",
-          "filler": true
         }
       ],
       "note": ""
     },
     "mfb": {
       "units": [
+        {
+          "team": "Queen Amidala",
+          "player": "DAVE115",
+          "filler": true
+        },
         {
           "team": "Taron Malicos",
           "player": "Vibara",
@@ -453,11 +457,6 @@
           "team": "Darth Malgus",
           "player": "DAVE115",
           "filler": true
-        },
-        {
-          "team": "Darth Malgus",
-          "player": "Забулдыга",
-          "filler": true
         }
       ],
       "note": ""
@@ -522,7 +521,7 @@
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2846964
+          "score": 2847815
         },
         {
           "team": "Home One",
@@ -537,7 +536,7 @@
         {
           "team": "Home One",
           "player": "BlastBomber",
-          "score": 2439748
+          "score": 2440280
         },
         {
           "team": "Home One",
@@ -587,13 +586,18 @@
         {
           "team": "Home One",
           "player": "Adrian",
-          "score": 2147342
+          "score": 2146975
         }
       ],
       "note": ""
     },
     "mbt": {
       "units": [
+        {
+          "team": "Darth Malgus",
+          "player": "Забулдыга",
+          "filler": true
+        },
         {
           "team": "Darth Malgus",
           "player": "Eytanobi",
@@ -713,17 +717,17 @@
           "team": "Dark Trooper Moff Gideon",
           "player": "Забулдыга",
           "filler": true
-        },
-        {
-          "team": "Sith Triumvirate",
-          "player": "RoastMyChestnuts",
-          "filler": true
         }
       ],
       "note": ""
     },
     "mbb": {
       "units": [
+        {
+          "team": "Sith Triumvirate",
+          "player": "RoastMyChestnuts",
+          "filler": true
+        },
         {
           "team": "Sith Triumvirate",
           "player": "Matt The Radar Technician",
@@ -791,6 +795,11 @@
         },
         {
           "team": "Sith Triumvirate",
+          "player": "Тай",
+          "filler": true
+        },
+        {
+          "team": "Sith Triumvirate",
           "player": "Забулдыга",
           "filler": true
         },
@@ -821,12 +830,12 @@
         },
         {
           "team": "General Skywalker 501st",
-          "player": "Darthibryxx",
+          "player": "DAVE115",
           "filler": true
         },
         {
           "team": "General Skywalker 501st",
-          "player": "DAVE115",
+          "player": "Darthibryxx",
           "filler": true
         },
         {
@@ -837,16 +846,6 @@
         {
           "team": "General Skywalker 501st",
           "player": "Jerome Willem",
-          "filler": true
-        },
-        {
-          "team": "General Skywalker 501st",
-          "player": "DarthMalgus",
-          "filler": true
-        },
-        {
-          "team": "Mon Mothma w/ Luthen Rael",
-          "player": "Eytanobi",
           "filler": true
         }
       ],
@@ -957,12 +956,12 @@
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2846964
+          "score": 2847815
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2846964
+          "score": 2847815
         },
         {
           "team": "Chimaera",
@@ -1080,8 +1079,13 @@
           "weak": true
         },
         {
-          "team": "Dr. Aphra",
-          "player": "MrKrol",
+          "team": "General Skywalker 501st",
+          "player": "DarthMalgus",
+          "filler": true
+        },
+        {
+          "team": "Mon Mothma w/ Luthen Rael",
+          "player": "Eytanobi",
           "filler": true
         },
         {
@@ -1102,11 +1106,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "Vibara",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "EW",
           "filler": true
         }
       ],
@@ -1206,6 +1205,11 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
+          "player": "EW",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
           "player": "TOMER",
           "filler": true
         },
@@ -1232,11 +1236,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "Ven of Thila",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Theduke321",
           "filler": true
         }
       ],
