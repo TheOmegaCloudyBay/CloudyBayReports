@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T10:35:49.7645819Z",
+  "generated": "2026-12-20T14:37:07.4486091Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -501,13 +501,13 @@
         },
         {
           "team": "Home One",
-          "player": "TOMER",
-          "score": 3474125
+          "player": "DAVE115",
+          "score": 3548811
         },
         {
           "team": "Home One",
-          "player": "DAVE115",
-          "score": 3470299
+          "player": "TOMER",
+          "score": 3474125
         },
         {
           "team": "Home One",
@@ -916,23 +916,23 @@
         },
         {
           "team": "Chimaera",
-          "player": "TOMER",
-          "score": 3474125
+          "player": "DAVE115",
+          "score": 3548811
         },
         {
           "team": "Endurance",
-          "player": "TOMER",
-          "score": 3474125
+          "player": "DAVE115",
+          "score": 3548811
         },
         {
           "team": "Chimaera",
-          "player": "DAVE115",
-          "score": 3470299
+          "player": "TOMER",
+          "score": 3474125
         },
         {
           "team": "Endurance",
-          "player": "DAVE115",
-          "score": 3470299
+          "player": "TOMER",
+          "score": 3474125
         },
         {
           "team": "Chimaera",
@@ -1035,6 +1035,11 @@
           "weak": true
         },
         {
+          "team": "Geonosians",
+          "player": "Alex",
+          "weak": true
+        },
+        {
           "team": "Sith Triumvirate",
           "player": "Ajar",
           "weak": true
@@ -1042,11 +1047,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "jarek ryps",
-          "weak": true
-        },
-        {
-          "team": "Geonosians",
-          "player": "Alex",
           "weak": true
         },
         {
@@ -1160,6 +1160,11 @@
           "weak": true
         },
         {
+          "team": "Captain Rex Phoenix",
+          "player": "Alex",
+          "weak": true
+        },
+        {
           "team": "Great Mothers",
           "player": "Ajar",
           "weak": true
@@ -1167,11 +1172,6 @@
         {
           "team": "Sith Triumvirate",
           "player": "jarek ryps",
-          "weak": true
-        },
-        {
-          "team": "Captain Rex Phoenix",
-          "player": "Alex",
           "weak": true
         },
         {
