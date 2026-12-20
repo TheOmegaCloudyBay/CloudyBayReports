@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T22:41:58.2907662Z",
+  "generated": "2026-12-20T02:53:20.5175253Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -528,7 +528,7 @@
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2693570
+          "score": 2694515
         },
         {
           "team": "Home One",
@@ -968,12 +968,12 @@
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2693570
+          "score": 2694515
         },
         {
           "team": "Endurance",
           "player": "Тай",
-          "score": 2693570
+          "score": 2694515
         },
         {
           "team": "Chimaera",
@@ -1046,7 +1046,7 @@
           "weak": true
         },
         {
-          "team": "Captain Rex Phoenix",
+          "team": "Geonosians",
           "player": "Alex",
           "weak": true
         },
@@ -1171,13 +1171,13 @@
           "weak": true
         },
         {
-          "team": "Darth Malgus",
-          "player": "nnny2020",
+          "team": "Captain Rex Phoenix",
+          "player": "Alex",
           "weak": true
         },
         {
-          "team": "Geonosians",
-          "player": "Alex",
+          "team": "Darth Malgus",
+          "player": "nnny2020",
           "weak": true
         },
         {
