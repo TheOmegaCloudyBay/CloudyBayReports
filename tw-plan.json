@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T06:36:56.0386818Z",
+  "generated": "2026-12-20T10:35:49.7645819Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -277,6 +277,10 @@
         },
         {
           "team": "Bad Batch V2",
+          "player": "Itsmemario"
+        },
+        {
+          "team": "Bad Batch V2",
           "player": "Jerome Willem"
         },
         {
@@ -324,17 +328,17 @@
           "team": "Queen Amidala",
           "player": "DAVE115",
           "filler": true
-        },
-        {
-          "team": "Taron Malicos",
-          "player": "Vibara",
-          "filler": true
         }
       ],
       "note": ""
     },
     "mfb": {
       "units": [
+        {
+          "team": "Taron Malicos",
+          "player": "Vibara",
+          "filler": true
+        },
         {
           "team": "Taron Malicos",
           "player": "Eytanobi",
@@ -454,11 +458,6 @@
           "team": "Darth Malgus",
           "player": "Забулдыга",
           "filler": true
-        },
-        {
-          "team": "Darth Malgus",
-          "player": "Eytanobi",
-          "filler": true
         }
       ],
       "note": ""
@@ -478,7 +477,7 @@
         {
           "team": "Home One",
           "player": "Vibara",
-          "score": 4059026
+          "score": 4059211
         },
         {
           "team": "Home One",
@@ -518,7 +517,7 @@
         {
           "team": "Home One",
           "player": "Darthibryxx",
-          "score": 3019449
+          "score": 3019567
         },
         {
           "team": "Home One",
@@ -595,6 +594,11 @@
     },
     "mbt": {
       "units": [
+        {
+          "team": "Darth Malgus",
+          "player": "Eytanobi",
+          "filler": true
+        },
         {
           "team": "Great Mothers",
           "player": "The Omega",
@@ -714,17 +718,17 @@
           "team": "Sith Triumvirate",
           "player": "RoastMyChestnuts",
           "filler": true
-        },
-        {
-          "team": "Sith Triumvirate",
-          "player": "Matt The Radar Technician",
-          "filler": true
         }
       ],
       "note": ""
     },
     "mbb": {
       "units": [
+        {
+          "team": "Sith Triumvirate",
+          "player": "Matt The Radar Technician",
+          "filler": true
+        },
         {
           "team": "Sith Triumvirate",
           "player": "морфей",
@@ -844,11 +848,6 @@
           "team": "Mon Mothma w/ Luthen Rael",
           "player": "Eytanobi",
           "filler": true
-        },
-        {
-          "team": "Dr. Aphra",
-          "player": "MrKrol",
-          "filler": true
         }
       ],
       "note": ""
@@ -868,12 +867,12 @@
         {
           "team": "Chimaera",
           "player": "Vibara",
-          "score": 4059026
+          "score": 4059211
         },
         {
           "team": "Endurance",
           "player": "Vibara",
-          "score": 4059026
+          "score": 4059211
         },
         {
           "team": "Chimaera",
@@ -948,12 +947,12 @@
         {
           "team": "Chimaera",
           "player": "Darthibryxx",
-          "score": 3019449
+          "score": 3019567
         },
         {
           "team": "Endurance",
           "player": "Darthibryxx",
-          "score": 3019449
+          "score": 3019567
         },
         {
           "team": "Chimaera",
@@ -1081,6 +1080,11 @@
           "weak": true
         },
         {
+          "team": "Dr. Aphra",
+          "player": "MrKrol",
+          "filler": true
+        },
+        {
           "team": "Carth with Zaalbar Omicron",
           "player": "Darthibryxx",
           "filler": true
@@ -1103,11 +1107,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "EW",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "TOMER",
           "filler": true
         }
       ],
@@ -1207,6 +1206,11 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
+          "player": "TOMER",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
           "player": "Mol Eliza",
           "filler": true
         },
@@ -1233,11 +1237,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "Theduke321",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "жало",
           "filler": true
         }
       ],
