@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T06:37:01.5346118Z",
+  "generated": "2026-12-21T10:35:43.6728183Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -476,7 +476,7 @@
         {
           "team": "Home One",
           "player": "Vibara",
-          "score": 4059211
+          "score": 4071496
         },
         {
           "team": "Home One",
@@ -516,7 +516,7 @@
         {
           "team": "Home One",
           "player": "Darthibryxx",
-          "score": 3019567
+          "score": 3035694
         },
         {
           "team": "Home One",
@@ -735,12 +735,12 @@
         },
         {
           "team": "Sith Triumvirate",
-          "player": "морфей",
+          "player": "Vibara",
           "filler": true
         },
         {
           "team": "Sith Triumvirate",
-          "player": "Vibara",
+          "player": "морфей",
           "filler": true
         },
         {
@@ -830,12 +830,12 @@
         },
         {
           "team": "General Skywalker 501st",
-          "player": "DAVE115",
+          "player": "Darthibryxx",
           "filler": true
         },
         {
           "team": "General Skywalker 501st",
-          "player": "Darthibryxx",
+          "player": "DAVE115",
           "filler": true
         },
         {
@@ -866,12 +866,12 @@
         {
           "team": "Chimaera",
           "player": "Vibara",
-          "score": 4059211
+          "score": 4071496
         },
         {
           "team": "Endurance",
           "player": "Vibara",
-          "score": 4059211
+          "score": 4071496
         },
         {
           "team": "Chimaera",
@@ -946,12 +946,12 @@
         {
           "team": "Chimaera",
           "player": "Darthibryxx",
-          "score": 3019567
+          "score": 3035694
         },
         {
           "team": "Endurance",
           "player": "Darthibryxx",
-          "score": 3019567
+          "score": 3035694
         },
         {
           "team": "Chimaera",
@@ -1100,12 +1100,12 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
-          "player": "MrKrol",
+          "player": "Vibara",
           "filler": true
         },
         {
           "team": "Carth with Zaalbar Omicron",
-          "player": "Vibara",
+          "player": "MrKrol",
           "filler": true
         }
       ],
