@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T14:41:12.0719880Z",
+  "generated": "2026-12-21T18:35:31.9043507Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -525,7 +525,7 @@
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2694725
+          "score": 2795708
         },
         {
           "team": "Home One",
@@ -585,7 +585,7 @@
         {
           "team": "Home One",
           "player": "Adrian",
-          "score": 2147342
+          "score": 2147552
         }
       ],
       "note": ""
@@ -965,12 +965,12 @@
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2694725
+          "score": 2795708
         },
         {
           "team": "Endurance",
           "player": "Тай",
-          "score": 2694725
+          "score": 2795708
         },
         {
           "team": "Chimaera",
