@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T02:35:54.5944455Z",
+  "generated": "2026-12-21T06:37:01.5346118Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -148,6 +148,10 @@
         },
         {
           "team": "Sith Eternal Emperor",
+          "player": "Vibara"
+        },
+        {
+          "team": "Sith Eternal Emperor",
           "player": "MrKrol"
         },
         {
@@ -157,10 +161,6 @@
         {
           "team": "Sith Eternal Emperor",
           "player": "Darthibryxx"
-        },
-        {
-          "team": "Sith Eternal Emperor",
-          "player": "Vibara"
         },
         {
           "team": "Sith Eternal Emperor",
@@ -551,7 +551,7 @@
         {
           "team": "Home One",
           "player": "Javin Vigil",
-          "score": 2382877
+          "score": 2390289
         },
         {
           "team": "Home One",
