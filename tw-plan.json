@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T06:35:39.5822272Z",
+  "generated": "2026-12-22T10:36:06.1017000Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -463,12 +463,12 @@
         {
           "team": "Home One",
           "player": "MrKrol",
-          "score": 4232236
+          "score": 4239652
         },
         {
           "team": "Profundity",
           "player": "MrKrol",
-          "score": 4232236
+          "score": 4239652
         },
         {
           "team": "Home One",
@@ -513,7 +513,7 @@
         {
           "team": "Home One",
           "player": "Darthibryxx",
-          "score": 3035694
+          "score": 3035940
         },
         {
           "team": "Home One",
@@ -547,6 +547,11 @@
         },
         {
           "team": "Home One",
+          "player": "CDave",
+          "score": 2402552
+        },
+        {
+          "team": "Home One",
           "player": "Javin Vigil",
           "score": 2390289
         },
@@ -557,23 +562,18 @@
         },
         {
           "team": "Home One",
-          "player": "CDave",
-          "score": 2357659
-        },
-        {
-          "team": "Home One",
           "player": "The Omega",
-          "score": 2344282
+          "score": 2340839
         },
         {
           "team": "Home One",
           "player": "Matt The Radar Technician",
-          "score": 2311741
+          "score": 2311951
         },
         {
           "team": "Profundity",
           "player": "Matt The Radar Technician",
-          "score": 2311741
+          "score": 2311951
         },
         {
           "team": "Home One",
@@ -853,12 +853,12 @@
         {
           "team": "Chimaera",
           "player": "MrKrol",
-          "score": 4232236
+          "score": 4239652
         },
         {
           "team": "Endurance",
           "player": "MrKrol",
-          "score": 4232236
+          "score": 4239652
         },
         {
           "team": "Chimaera",
@@ -943,12 +943,12 @@
         {
           "team": "Chimaera",
           "player": "Darthibryxx",
-          "score": 3035694
+          "score": 3035940
         },
         {
           "team": "Endurance",
           "player": "Darthibryxx",
-          "score": 3035694
+          "score": 3035940
         },
         {
           "team": "Chimaera",
@@ -1061,6 +1061,11 @@
           "weak": true
         },
         {
+          "team": "Great Mothers",
+          "player": "Nyaus",
+          "weak": true
+        },
+        {
           "team": "Bad Batch V2",
           "player": "shai",
           "weak": true
@@ -1098,11 +1103,6 @@
         {
           "team": "General Skywalker 501st",
           "player": "Javin Vigil",
-          "filler": true
-        },
-        {
-          "team": "General Skywalker 501st",
-          "player": "Jerome Willem",
           "filler": true
         }
       ],
@@ -1192,6 +1192,11 @@
         },
         {
           "team": "Captain Rex Phoenix",
+          "player": "Nyaus",
+          "weak": true
+        },
+        {
+          "team": "Captain Rex Phoenix",
           "player": "shai",
           "weak": true
         },
@@ -1204,6 +1209,11 @@
           "team": "Rogue One",
           "player": "AviBrat",
           "weak": true
+        },
+        {
+          "team": "General Skywalker 501st",
+          "player": "Jerome Willem",
+          "filler": true
         },
         {
           "team": "General Skywalker 501st",
@@ -1223,16 +1233,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "морфей",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "MrKrol",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Vibara",
           "filler": true
         }
       ],
