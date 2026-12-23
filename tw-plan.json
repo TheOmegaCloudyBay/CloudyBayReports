@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T06:36:26.7297773Z",
+  "generated": "2026-12-23T10:43:07.4267995Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -269,6 +269,10 @@
         },
         {
           "team": "Commander Luke Skywalker",
+          "player": "Chewwy29"
+        },
+        {
+          "team": "Commander Luke Skywalker",
           "player": "FallenProphett"
         },
         {
@@ -320,17 +324,17 @@
           "team": "Queen Amidala",
           "player": "MrKrol",
           "filler": true
-        },
-        {
-          "team": "Queen Amidala",
-          "player": "EW",
-          "filler": true
         }
       ],
       "note": ""
     },
     "mfb": {
       "units": [
+        {
+          "team": "Queen Amidala",
+          "player": "EW",
+          "filler": true
+        },
         {
           "team": "Queen Amidala",
           "player": "TOMER",
@@ -450,11 +454,6 @@
           "team": "Bo Katan (Mand'alor)",
           "player": "EW",
           "filler": true
-        },
-        {
-          "team": "Bo Katan (Mand'alor)",
-          "player": "DeathlessKing",
-          "filler": true
         }
       ],
       "note": ""
@@ -564,7 +563,7 @@
         {
           "team": "Home One",
           "player": "The Omega",
-          "score": 2340839
+          "score": 2334062
         },
         {
           "team": "Home One",
@@ -591,6 +590,11 @@
     },
     "mbt": {
       "units": [
+        {
+          "team": "Bo Katan (Mand'alor)",
+          "player": "DeathlessKing",
+          "filler": true
+        },
         {
           "team": "Gungans",
           "player": "Vibara",
@@ -710,17 +714,17 @@
           "team": "Dark Trooper Moff Gideon",
           "player": "TOMER",
           "filler": true
-        },
-        {
-          "team": "Dark Trooper Moff Gideon",
-          "player": "MrKrol",
-          "filler": true
         }
       ],
       "note": ""
     },
     "mbb": {
       "units": [
+        {
+          "team": "Dark Trooper Moff Gideon",
+          "player": "MrKrol",
+          "filler": true
+        },
         {
           "team": "Dark Trooper Moff Gideon",
           "player": "Eytanobi",
@@ -839,11 +843,6 @@
         {
           "team": "Sith Triumvirate",
           "player": "Chewwy29",
-          "filler": true
-        },
-        {
-          "team": "General Skywalker 501st",
-          "player": "морфей",
           "filler": true
         }
       ],
@@ -1057,7 +1056,7 @@
           "weak": true
         },
         {
-          "team": "Captain Rex Phoenix",
+          "team": "Rogue One",
           "player": "Nyaus",
           "weak": true
         },
@@ -1070,6 +1069,11 @@
           "team": "Rogue One",
           "player": "AviBrat",
           "weak": true
+        },
+        {
+          "team": "General Skywalker 501st",
+          "player": "морфей",
+          "filler": true
         },
         {
           "team": "General Skywalker 501st",
@@ -1099,11 +1103,6 @@
         {
           "team": "Mon Mothma w/ Luthen Rael",
           "player": "Eytanobi",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Darthibryxx",
           "filler": true
         }
       ],
@@ -1203,6 +1202,11 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
+          "player": "Darthibryxx",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
           "player": "морфей",
           "filler": true
         },
@@ -1229,11 +1233,6 @@
         {
           "team": "Carth with Zaalbar Omicron",
           "player": "Mol Eliza",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Jerome Willem",
           "filler": true
         }
       ],
