@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T10:36:06.1017000Z",
+  "generated": "2026-12-23T06:36:26.7297773Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -288,10 +288,6 @@
           "player": "MrKrol"
         },
         {
-          "team": "Mauldalorians",
-          "player": "nnny2020"
-        },
-        {
           "team": "Bad Batch V2",
           "player": "Itsmemario"
         },
@@ -324,17 +320,17 @@
           "team": "Queen Amidala",
           "player": "MrKrol",
           "filler": true
+        },
+        {
+          "team": "Queen Amidala",
+          "player": "EW",
+          "filler": true
         }
       ],
       "note": ""
     },
     "mfb": {
       "units": [
-        {
-          "team": "Queen Amidala",
-          "player": "EW",
-          "filler": true
-        },
         {
           "team": "Queen Amidala",
           "player": "TOMER",
@@ -454,6 +450,11 @@
           "team": "Bo Katan (Mand'alor)",
           "player": "EW",
           "filler": true
+        },
+        {
+          "team": "Bo Katan (Mand'alor)",
+          "player": "DeathlessKing",
+          "filler": true
         }
       ],
       "note": ""
@@ -513,12 +514,12 @@
         {
           "team": "Home One",
           "player": "Darthibryxx",
-          "score": 3035940
+          "score": 3035963
         },
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2847950
+          "score": 2849407
         },
         {
           "team": "Home One",
@@ -583,18 +584,13 @@
         {
           "team": "Home One",
           "player": "ZivGG",
-          "score": 2185581
+          "score": 2218891
         }
       ],
       "note": ""
     },
     "mbt": {
       "units": [
-        {
-          "team": "Bo Katan (Mand'alor)",
-          "player": "DeathlessKing",
-          "filler": true
-        },
         {
           "team": "Gungans",
           "player": "Vibara",
@@ -714,17 +710,17 @@
           "team": "Dark Trooper Moff Gideon",
           "player": "TOMER",
           "filler": true
+        },
+        {
+          "team": "Dark Trooper Moff Gideon",
+          "player": "MrKrol",
+          "filler": true
         }
       ],
       "note": ""
     },
     "mbb": {
       "units": [
-        {
-          "team": "Dark Trooper Moff Gideon",
-          "player": "MrKrol",
-          "filler": true
-        },
         {
           "team": "Dark Trooper Moff Gideon",
           "player": "Eytanobi",
@@ -837,12 +833,17 @@
         },
         {
           "team": "Sith Triumvirate",
-          "player": "Chewwy29",
+          "player": "Yarael Poof",
           "filler": true
         },
         {
           "team": "Sith Triumvirate",
-          "player": "nnny2020",
+          "player": "Chewwy29",
+          "filler": true
+        },
+        {
+          "team": "General Skywalker 501st",
+          "player": "морфей",
           "filler": true
         }
       ],
@@ -943,22 +944,22 @@
         {
           "team": "Chimaera",
           "player": "Darthibryxx",
-          "score": 3035940
+          "score": 3035963
         },
         {
           "team": "Endurance",
           "player": "Darthibryxx",
-          "score": 3035940
+          "score": 3035963
         },
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2847950
+          "score": 2849407
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2847950
+          "score": 2849407
         },
         {
           "team": "Chimaera",
@@ -996,18 +997,18 @@
           "weak": true
         },
         {
-          "team": "Sith Triumvirate",
+          "team": "Great Mothers",
           "player": "Yarael Poof",
-          "weak": true
-        },
-        {
-          "team": "Zorii Resistance",
-          "player": "Adrian",
           "weak": true
         },
         {
           "team": "General Skywalker 501st",
           "player": "Diego",
+          "weak": true
+        },
+        {
+          "team": "Zorii Resistance",
+          "player": "Adrian",
           "weak": true
         },
         {
@@ -1041,54 +1042,34 @@
           "weak": true
         },
         {
-          "team": "Sith Triumvirate",
-          "player": "jarek ryps",
-          "weak": true
-        },
-        {
           "team": "Great Mothers",
           "player": "bob12825",
           "weak": true
         },
         {
-          "team": "Nightsisters",
+          "team": "Captain Rex Phoenix",
           "player": "Elite Pineapple",
           "weak": true
         },
         {
-          "team": "Captain Rex Phoenix",
+          "team": "Bad Batch",
           "player": "Lukypro30",
           "weak": true
         },
         {
-          "team": "Great Mothers",
+          "team": "Captain Rex Phoenix",
           "player": "Nyaus",
           "weak": true
         },
         {
-          "team": "Bad Batch V2",
+          "team": "Captain Rex Phoenix",
           "player": "shai",
           "weak": true
         },
         {
-          "team": "Bad Batch",
-          "player": "Ani skywalker2498",
-          "weak": true
-        },
-        {
-          "team": "Captain Rex Phoenix",
-          "player": "Bameiro Kulumie",
-          "weak": true
-        },
-        {
-          "team": "Captain Rex Phoenix",
+          "team": "Rogue One",
           "player": "AviBrat",
           "weak": true
-        },
-        {
-          "team": "General Skywalker 501st",
-          "player": "морфей",
-          "filler": true
         },
         {
           "team": "General Skywalker 501st",
@@ -1103,6 +1084,26 @@
         {
           "team": "General Skywalker 501st",
           "player": "Javin Vigil",
+          "filler": true
+        },
+        {
+          "team": "General Skywalker 501st",
+          "player": "Jerome Willem",
+          "filler": true
+        },
+        {
+          "team": "General Skywalker 501st",
+          "player": "DarthMalgus",
+          "filler": true
+        },
+        {
+          "team": "Mon Mothma w/ Luthen Rael",
+          "player": "Eytanobi",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "Darthibryxx",
           "filler": true
         }
       ],
@@ -1121,18 +1122,18 @@
           "weak": true
         },
         {
-          "team": "Great Mothers",
+          "team": "Baylan Skoll",
           "player": "Yarael Poof",
-          "weak": true
-        },
-        {
-          "team": "Commander Luke Skywalker",
-          "player": "Adrian",
           "weak": true
         },
         {
           "team": "Great Mothers",
           "player": "Diego",
+          "weak": true
+        },
+        {
+          "team": "Commander Luke Skywalker",
+          "player": "Adrian",
           "weak": true
         },
         {
@@ -1171,68 +1172,68 @@
           "weak": true
         },
         {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "jarek ryps",
-          "weak": true
-        },
-        {
-          "team": "Darth Malgus",
-          "player": "nnny2020",
-          "weak": true
-        },
-        {
-          "team": "Captain Rex Phoenix",
+          "team": "Nightsisters",
           "player": "Elite Pineapple",
           "weak": true
         },
         {
-          "team": "Bad Batch",
+          "team": "Captain Rex Phoenix",
           "player": "Lukypro30",
           "weak": true
         },
         {
-          "team": "Captain Rex Phoenix",
+          "team": "Great Mothers",
           "player": "Nyaus",
           "weak": true
         },
         {
-          "team": "Captain Rex Phoenix",
+          "team": "Bad Batch V2",
           "player": "shai",
           "weak": true
         },
         {
-          "team": "Captain Phasma",
-          "player": "Ani skywalker2498",
+          "team": "Captain Rex Phoenix",
+          "player": "Bameiro Kulumie",
           "weak": true
         },
         {
-          "team": "Rogue One",
+          "team": "Captain Rex Phoenix",
           "player": "AviBrat",
           "weak": true
         },
         {
-          "team": "General Skywalker 501st",
-          "player": "Jerome Willem",
-          "filler": true
-        },
-        {
-          "team": "General Skywalker 501st",
-          "player": "DarthMalgus",
-          "filler": true
-        },
-        {
-          "team": "Mon Mothma w/ Luthen Rael",
-          "player": "Eytanobi",
-          "filler": true
-        },
-        {
-          "team": "Carth with Zaalbar Omicron",
-          "player": "Darthibryxx",
-          "filler": true
-        },
-        {
           "team": "Carth with Zaalbar Omicron",
           "player": "морфей",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "MrKrol",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "Vibara",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "EW",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "TOMER",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "Mol Eliza",
+          "filler": true
+        },
+        {
+          "team": "Carth with Zaalbar Omicron",
+          "player": "Jerome Willem",
           "filler": true
         }
       ],
