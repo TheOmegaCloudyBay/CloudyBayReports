@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T10:43:07.4267995Z",
+  "generated": "2026-12-23T14:35:40.9351268Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -144,11 +144,11 @@
         },
         {
           "team": "Sith Eternal Emperor",
-          "player": "DAVE115"
+          "player": "Vibara"
         },
         {
           "team": "Sith Eternal Emperor",
-          "player": "Vibara"
+          "player": "DAVE115"
         },
         {
           "team": "Sith Eternal Emperor",
@@ -473,7 +473,7 @@
         {
           "team": "Home One",
           "player": "Vibara",
-          "score": 4071496
+          "score": 4074846
         },
         {
           "team": "Home One",
@@ -493,7 +493,7 @@
         {
           "team": "Home One",
           "player": "жало",
-          "score": 3754921
+          "score": 3757674
         },
         {
           "team": "Home One",
@@ -513,12 +513,12 @@
         {
           "team": "Home One",
           "player": "Darthibryxx",
-          "score": 3035963
+          "score": 3038390
         },
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2849407
+          "score": 2855357
         },
         {
           "team": "Home One",
@@ -563,7 +563,7 @@
         {
           "team": "Home One",
           "player": "The Omega",
-          "score": 2334062
+          "score": 2343345
         },
         {
           "team": "Home One",
@@ -863,12 +863,12 @@
         {
           "team": "Chimaera",
           "player": "Vibara",
-          "score": 4071496
+          "score": 4074846
         },
         {
           "team": "Endurance",
           "player": "Vibara",
-          "score": 4071496
+          "score": 4074846
         },
         {
           "team": "Chimaera",
@@ -903,12 +903,12 @@
         {
           "team": "Chimaera",
           "player": "жало",
-          "score": 3754921
+          "score": 3757674
         },
         {
           "team": "Endurance",
           "player": "жало",
-          "score": 3754921
+          "score": 3757674
         },
         {
           "team": "Chimaera",
@@ -943,22 +943,22 @@
         {
           "team": "Chimaera",
           "player": "Darthibryxx",
-          "score": 3035963
+          "score": 3038390
         },
         {
           "team": "Endurance",
           "player": "Darthibryxx",
-          "score": 3035963
+          "score": 3038390
         },
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2849407
+          "score": 2855357
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2849407
+          "score": 2855357
         },
         {
           "team": "Chimaera",
