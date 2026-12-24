@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T03:31:19.5508803Z",
+  "generated": "2026-12-24T06:36:12.5660861Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -553,7 +553,7 @@
         {
           "team": "Home One",
           "player": "Javin Vigil",
-          "score": 2390289
+          "score": 2396971
         },
         {
           "team": "Home One",
@@ -563,7 +563,7 @@
         {
           "team": "Home One",
           "player": "The Omega",
-          "score": 2356022
+          "score": 2348386
         },
         {
           "team": "Home One",
@@ -1212,12 +1212,12 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
-          "player": "MrKrol",
+          "player": "Vibara",
           "filler": true
         },
         {
           "team": "Carth with Zaalbar Omicron",
-          "player": "Vibara",
+          "player": "MrKrol",
           "filler": true
         },
         {
