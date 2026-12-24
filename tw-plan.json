@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T06:36:12.5660861Z",
+  "generated": "2026-12-24T10:35:52.5258011Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -513,12 +513,12 @@
         {
           "team": "Home One",
           "player": "Darthibryxx",
-          "score": 3038390
+          "score": 3045172
         },
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2857866
+          "score": 2859559
         },
         {
           "team": "Home One",
@@ -568,12 +568,12 @@
         {
           "team": "Home One",
           "player": "Matt The Radar Technician",
-          "score": 2311951
+          "score": 2314870
         },
         {
           "team": "Profundity",
           "player": "Matt The Radar Technician",
-          "score": 2311951
+          "score": 2314870
         },
         {
           "team": "Home One",
@@ -943,22 +943,22 @@
         {
           "team": "Chimaera",
           "player": "Darthibryxx",
-          "score": 3038390
+          "score": 3045172
         },
         {
           "team": "Endurance",
           "player": "Darthibryxx",
-          "score": 3038390
+          "score": 3045172
         },
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2857866
+          "score": 2859559
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2857866
+          "score": 2859559
         },
         {
           "team": "Chimaera",
@@ -1077,12 +1077,12 @@
         },
         {
           "team": "General Skywalker 501st",
-          "player": "DAVE115",
+          "player": "Darthibryxx",
           "filler": true
         },
         {
           "team": "General Skywalker 501st",
-          "player": "Darthibryxx",
+          "player": "DAVE115",
           "filler": true
         },
         {
@@ -1212,12 +1212,12 @@
         },
         {
           "team": "Carth with Zaalbar Omicron",
-          "player": "Vibara",
+          "player": "MrKrol",
           "filler": true
         },
         {
           "team": "Carth with Zaalbar Omicron",
-          "player": "MrKrol",
+          "player": "Vibara",
           "filler": true
         },
         {
