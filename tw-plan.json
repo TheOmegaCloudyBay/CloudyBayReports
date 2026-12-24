@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T14:35:40.9351268Z",
+  "generated": "2026-12-24T02:16:57.8236304Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -478,7 +478,7 @@
         {
           "team": "Home One",
           "player": "Eytanobi",
-          "score": 3972663
+          "score": 3980347
         },
         {
           "team": "Home One",
@@ -518,12 +518,12 @@
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2855357
+          "score": 2857866
         },
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2795708
+          "score": 2795763
         },
         {
           "team": "Home One",
@@ -543,7 +543,7 @@
         {
           "team": "Home One",
           "player": "Jerome Willem",
-          "score": 2404446
+          "score": 2406511
         },
         {
           "team": "Home One",
@@ -563,7 +563,7 @@
         {
           "team": "Home One",
           "player": "The Omega",
-          "score": 2343345
+          "score": 2356022
         },
         {
           "team": "Home One",
@@ -873,12 +873,12 @@
         {
           "team": "Chimaera",
           "player": "Eytanobi",
-          "score": 3972663
+          "score": 3980347
         },
         {
           "team": "Endurance",
           "player": "Eytanobi",
-          "score": 3972663
+          "score": 3980347
         },
         {
           "team": "Chimaera",
@@ -953,22 +953,22 @@
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2855357
+          "score": 2857866
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2855357
+          "score": 2857866
         },
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2795708
+          "score": 2795763
         },
         {
           "team": "Endurance",
           "player": "Тай",
-          "score": 2795708
+          "score": 2795763
         },
         {
           "team": "Chimaera",
