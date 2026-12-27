@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T23:14:43.4191911Z",
+  "generated": "2026-12-27T03:15:30.0010678Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -516,7 +516,7 @@
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2810065
+          "score": 2812108
         },
         {
           "team": "Home One",
@@ -961,7 +961,7 @@
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2810065
+          "score": 2812108
         }
       ],
       "note": ""
