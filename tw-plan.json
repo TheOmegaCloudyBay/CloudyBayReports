@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T07:15:05.9393429Z",
+  "generated": "2026-12-27T10:39:52.3387622Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -486,7 +486,7 @@
         {
           "team": "Home One",
           "player": "DAVE115",
-          "score": 3547616
+          "score": 3551804
         },
         {
           "team": "Home One",
@@ -506,7 +506,7 @@
         {
           "team": "Home One",
           "player": "Darthibryxx",
-          "score": 3049507
+          "score": 3049306
         },
         {
           "team": "Home One",
@@ -551,7 +551,7 @@
         {
           "team": "Home One",
           "player": "The Omega",
-          "score": 2348386
+          "score": 2352799
         },
         {
           "team": "Home One",
@@ -901,12 +901,12 @@
         {
           "team": "Chimaera",
           "player": "DAVE115",
-          "score": 3547616
+          "score": 3551804
         },
         {
           "team": "Endurance",
           "player": "DAVE115",
-          "score": 3547616
+          "score": 3551804
         },
         {
           "team": "Chimaera",
@@ -941,12 +941,12 @@
         {
           "team": "Chimaera",
           "player": "Darthibryxx",
-          "score": 3049507
+          "score": 3049306
         },
         {
           "team": "Endurance",
           "player": "Darthibryxx",
-          "score": 3049507
+          "score": 3049306
         },
         {
           "team": "Chimaera",
@@ -1190,12 +1190,12 @@
         },
         {
           "team": "General Skywalker 501st",
-          "player": "Darthibryxx",
+          "player": "DAVE115",
           "filler": true
         },
         {
           "team": "General Skywalker 501st",
-          "player": "DAVE115",
+          "player": "Darthibryxx",
           "filler": true
         },
         {
