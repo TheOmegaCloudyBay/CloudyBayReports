@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T15:14:54.0982667Z",
+  "generated": "2026-12-27T18:36:29.3646173Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -212,11 +212,11 @@
         },
         {
           "team": "Great Mothers",
-          "player": "ZivGG"
+          "player": "Henry"
         },
         {
           "team": "Great Mothers",
-          "player": "Henry"
+          "player": "ZivGG"
         }
       ],
       "note": "Galactic Legends: Lord Vader (DS Clones) (5), Rey (3), Sith Eternal Emperor (8)"
@@ -511,17 +511,22 @@
         {
           "team": "Home One",
           "player": "Squaredevil",
-          "score": 2867652
+          "score": 2868105
         },
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2812108
+          "score": 2812614
         },
         {
           "team": "Home One",
           "player": "BlastBomber",
           "score": 2454013
+        },
+        {
+          "team": "Home One",
+          "player": "Javin Vigil",
+          "score": 2449932
         },
         {
           "team": "Home One",
@@ -540,18 +545,13 @@
         },
         {
           "team": "Home One",
-          "player": "Javin Vigil",
-          "score": 2396971
-        },
-        {
-          "team": "Home One",
           "player": "RoastMyChestnuts",
           "score": 2373640
         },
         {
           "team": "Home One",
           "player": "The Omega",
-          "score": 2359573
+          "score": 2355698
         },
         {
           "team": "Home One",
@@ -951,17 +951,17 @@
         {
           "team": "Chimaera",
           "player": "Squaredevil",
-          "score": 2867652
+          "score": 2868105
         },
         {
           "team": "Endurance",
           "player": "Squaredevil",
-          "score": 2867652
+          "score": 2868105
         },
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2812108
+          "score": 2812614
         }
       ],
       "note": ""
