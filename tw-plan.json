@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T10:35:55.8729091Z",
+  "generated": "2026-12-29T06:36:46.2472574Z",
   "slots": 25,
   "absent": [],
   "short": [
@@ -71,6 +71,10 @@
         },
         {
           "team": "Jedi Master Kenobi",
+          "player": "Dee"
+        },
+        {
+          "team": "Jedi Master Kenobi",
           "player": "DAVE115"
         },
         {
@@ -108,13 +112,9 @@
         {
           "team": "Bo Katan (Mand'alor)",
           "player": "CDave"
-        },
-        {
-          "team": "Bo Katan (Mand'alor)",
-          "player": "ZivGG"
         }
       ],
-      "note": "Galactic Legends: Jabba the Hutt (8), Jedi Master Kenobi (9)"
+      "note": "Galactic Legends: Jabba the Hutt (8), Jedi Master Kenobi (10)"
     },
     "fb": {
       "units": [
@@ -124,11 +124,11 @@
         },
         {
           "team": "Lord Vader (DS Clones)",
-          "player": "NeonZombie"
+          "player": "Itsmemario"
         },
         {
           "team": "Lord Vader (DS Clones)",
-          "player": "Itsmemario"
+          "player": "NeonZombie"
         },
         {
           "team": "Lord Vader (DS Clones)",
@@ -183,6 +183,10 @@
           "player": "bob12825"
         },
         {
+          "team": "Bo Katan (Mand'alor)",
+          "player": "ZivGG"
+        },
+        {
           "team": "Gungans",
           "player": "MrKrol"
         },
@@ -213,16 +217,16 @@
         {
           "team": "Great Mothers",
           "player": "Henry"
-        },
-        {
-          "team": "Great Mothers",
-          "player": "ZivGG"
         }
       ],
       "note": "Galactic Legends: Lord Vader (DS Clones) (5), Rey (3), Sith Eternal Emperor (8)"
     },
     "mft": {
       "units": [
+        {
+          "team": "Great Mothers",
+          "player": "ZivGG"
+        },
         {
           "team": "Great Mothers",
           "player": "somo4"
@@ -318,16 +322,16 @@
         {
           "team": "Commander Luke Skywalker",
           "player": "Chewwy29"
-        },
-        {
-          "team": "Commander Luke Skywalker",
-          "player": "FallenProphett"
         }
       ],
       "note": ""
     },
     "mfb": {
       "units": [
+        {
+          "team": "Commander Luke Skywalker",
+          "player": "FallenProphett"
+        },
         {
           "team": "Iden Versio Special Forces",
           "player": "Itsmemario"
@@ -414,6 +418,11 @@
           "filler": true
         },
         {
+          "team": "Taron Malicos",
+          "player": "Dee",
+          "filler": true
+        },
+        {
           "team": "Saw Gerrera w/ Luthen Rael",
           "player": "MrKrol",
           "filler": true
@@ -431,16 +440,6 @@
         {
           "team": "Saw Gerrera w/ Luthen Rael",
           "player": "EW",
-          "filler": true
-        },
-        {
-          "team": "Tuskens",
-          "player": "MrKrol",
-          "filler": true
-        },
-        {
-          "team": "Tuskens",
-          "player": "TOMER",
           "filler": true
         }
       ],
@@ -466,7 +465,7 @@
         {
           "team": "Home One",
           "player": "Eytanobi",
-          "score": 3980347
+          "score": 3980422
         },
         {
           "team": "Home One",
@@ -486,17 +485,17 @@
         {
           "team": "Home One",
           "player": "DAVE115",
-          "score": 3551804
+          "score": 3581972
+        },
+        {
+          "team": "Home One",
+          "player": "TOMER",
+          "score": 3483524
         },
         {
           "team": "Home One",
           "player": "Seth Ld",
           "score": 3478521
-        },
-        {
-          "team": "Home One",
-          "player": "TOMER",
-          "score": 3476866
         },
         {
           "team": "Home One",
@@ -506,7 +505,7 @@
         {
           "team": "Home One",
           "player": "Darthibryxx",
-          "score": 3049306
+          "score": 3050642
         },
         {
           "team": "Home One",
@@ -516,12 +515,12 @@
         {
           "team": "Home One",
           "player": "Тай",
-          "score": 2812614
+          "score": 2816997
         },
         {
           "team": "Home One",
           "player": "BlastBomber",
-          "score": 2454013
+          "score": 2490280
         },
         {
           "team": "Home One",
@@ -535,23 +534,23 @@
         },
         {
           "team": "Home One",
+          "player": "CDave",
+          "score": 2406539
+        },
+        {
+          "team": "Home One",
           "player": "Jerome Willem",
           "score": 2406511
         },
         {
           "team": "Home One",
-          "player": "CDave",
-          "score": 2403704
+          "player": "The Omega",
+          "score": 2394348
         },
         {
           "team": "Home One",
           "player": "RoastMyChestnuts",
           "score": 2373640
-        },
-        {
-          "team": "Home One",
-          "player": "The Omega",
-          "score": 2355698
         },
         {
           "team": "Home One",
@@ -565,19 +564,29 @@
         },
         {
           "team": "Home One",
-          "player": "Mol Eliza",
-          "score": 2293427
+          "player": "Dee",
+          "score": 2330483
         },
         {
           "team": "Home One",
-          "player": "ZivGG",
-          "score": 2253801
+          "player": "Mol Eliza",
+          "score": 2293427
         }
       ],
       "note": ""
     },
     "mbt": {
       "units": [
+        {
+          "team": "Tuskens",
+          "player": "MrKrol",
+          "filler": true
+        },
+        {
+          "team": "Tuskens",
+          "player": "TOMER",
+          "filler": true
+        },
         {
           "team": "Tuskens",
           "player": "Darthibryxx",
@@ -616,6 +625,11 @@
         {
           "team": "Tuskens",
           "player": "Squaredevil",
+          "filler": true
+        },
+        {
+          "team": "Tuskens",
+          "player": "Dee",
           "filler": true
         },
         {
@@ -650,6 +664,11 @@
         },
         {
           "team": "Darth Malgus",
+          "player": "Dee",
+          "filler": true
+        },
+        {
+          "team": "Darth Malgus",
           "player": "Eytanobi",
           "filler": true
         },
@@ -682,7 +701,12 @@
           "team": "Great Mothers",
           "player": "Vibara",
           "filler": true
-        },
+        }
+      ],
+      "note": ""
+    },
+    "mbb": {
+      "units": [
         {
           "team": "Great Mothers",
           "player": "Eytanobi",
@@ -702,12 +726,7 @@
           "team": "Great Mothers",
           "player": "Seth Ld",
           "filler": true
-        }
-      ],
-      "note": ""
-    },
-    "mbb": {
-      "units": [
+        },
         {
           "team": "Great Mothers",
           "player": "EW",
@@ -721,6 +740,11 @@
         {
           "team": "Great Mothers",
           "player": "Тай",
+          "filler": true
+        },
+        {
+          "team": "Great Mothers",
+          "player": "Dee",
           "filler": true
         },
         {
@@ -769,6 +793,11 @@
           "filler": true
         },
         {
+          "team": "Dark Trooper Moff Gideon",
+          "player": "Dee",
+          "filler": true
+        },
+        {
           "team": "Sith Triumvirate",
           "player": "RoastMyChestnuts",
           "filler": true
@@ -802,36 +831,6 @@
           "team": "Sith Triumvirate",
           "player": "CDave",
           "filler": true
-        },
-        {
-          "team": "Sith Triumvirate",
-          "player": "ZivGG",
-          "filler": true
-        },
-        {
-          "team": "Sith Triumvirate",
-          "player": "Eytanobi",
-          "filler": true
-        },
-        {
-          "team": "Sith Triumvirate",
-          "player": "EW",
-          "filler": true
-        },
-        {
-          "team": "Sith Triumvirate",
-          "player": "DeathlessKing",
-          "filler": true
-        },
-        {
-          "team": "Sith Triumvirate",
-          "player": "жало",
-          "filler": true
-        },
-        {
-          "team": "Sith Triumvirate",
-          "player": "Darthibryxx",
-          "filler": true
         }
       ],
       "note": ""
@@ -861,12 +860,12 @@
         {
           "team": "Chimaera",
           "player": "Eytanobi",
-          "score": 3980347
+          "score": 3980422
         },
         {
           "team": "Endurance",
           "player": "Eytanobi",
-          "score": 3980347
+          "score": 3980422
         },
         {
           "team": "Chimaera",
@@ -901,12 +900,22 @@
         {
           "team": "Chimaera",
           "player": "DAVE115",
-          "score": 3551804
+          "score": 3581972
         },
         {
           "team": "Endurance",
           "player": "DAVE115",
-          "score": 3551804
+          "score": 3581972
+        },
+        {
+          "team": "Chimaera",
+          "player": "TOMER",
+          "score": 3483524
+        },
+        {
+          "team": "Endurance",
+          "player": "TOMER",
+          "score": 3483524
         },
         {
           "team": "Chimaera",
@@ -917,16 +926,6 @@
           "team": "Endurance",
           "player": "Seth Ld",
           "score": 3478521
-        },
-        {
-          "team": "Chimaera",
-          "player": "TOMER",
-          "score": 3476866
-        },
-        {
-          "team": "Endurance",
-          "player": "TOMER",
-          "score": 3476866
         },
         {
           "team": "Chimaera",
@@ -941,12 +940,12 @@
         {
           "team": "Chimaera",
           "player": "Darthibryxx",
-          "score": 3049306
+          "score": 3050642
         },
         {
           "team": "Endurance",
           "player": "Darthibryxx",
-          "score": 3049306
+          "score": 3050642
         },
         {
           "team": "Chimaera",
@@ -961,7 +960,7 @@
         {
           "team": "Chimaera",
           "player": "Тай",
-          "score": 2812614
+          "score": 2816997
         }
       ],
       "note": ""
@@ -1049,48 +1048,48 @@
           "weak": true
         },
         {
+          "team": "Geonosians",
+          "player": "Chosen one",
+          "weak": true
+        },
+        {
+          "team": "Captain Rex Phoenix",
+          "player": "Hersh Bathens",
+          "weak": true
+        },
+        {
           "team": "Rogue One",
           "player": "AviBrat",
           "weak": true
         },
         {
           "team": "Sith Triumvirate",
-          "player": "Mol Eliza",
+          "player": "Dee",
           "filler": true
         },
         {
           "team": "Sith Triumvirate",
-          "player": "Javin Vigil",
+          "player": "ZivGG",
           "filler": true
         },
         {
           "team": "Sith Triumvirate",
-          "player": "Тай",
+          "player": "Eytanobi",
           "filler": true
         },
         {
           "team": "Sith Triumvirate",
-          "player": "The Omega",
+          "player": "EW",
           "filler": true
         },
         {
           "team": "Sith Triumvirate",
-          "player": "DAVE115",
+          "player": "DeathlessKing",
           "filler": true
         },
         {
           "team": "Sith Triumvirate",
-          "player": "BlastBomber",
-          "filler": true
-        },
-        {
-          "team": "Sith Triumvirate",
-          "player": "Yarael Poof",
-          "filler": true
-        },
-        {
-          "team": "Sith Triumvirate",
-          "player": "Chewwy29",
+          "player": "жало",
           "filler": true
         }
       ],
@@ -1175,7 +1174,17 @@
         },
         {
           "team": "Captain Rex Phoenix",
+          "player": "Chosen one",
+          "weak": true
+        },
+        {
+          "team": "Captain Rex Phoenix",
           "player": "Bameiro Kulumie",
+          "weak": true
+        },
+        {
+          "team": "Captain Phasma",
+          "player": "Hersh Bathens",
           "weak": true
         },
         {
@@ -1184,43 +1193,33 @@
           "weak": true
         },
         {
-          "team": "General Skywalker 501st",
-          "player": "морфей",
-          "filler": true
-        },
-        {
-          "team": "General Skywalker 501st",
-          "player": "DAVE115",
-          "filler": true
-        },
-        {
-          "team": "General Skywalker 501st",
+          "team": "Sith Triumvirate",
           "player": "Darthibryxx",
           "filler": true
         },
         {
-          "team": "General Skywalker 501st",
-          "player": "Seth Ld",
+          "team": "Sith Triumvirate",
+          "player": "Mol Eliza",
           "filler": true
         },
         {
-          "team": "General Skywalker 501st",
+          "team": "Sith Triumvirate",
           "player": "Javin Vigil",
           "filler": true
         },
         {
-          "team": "General Skywalker 501st",
-          "player": "Jerome Willem",
+          "team": "Sith Triumvirate",
+          "player": "Тай",
           "filler": true
         },
         {
-          "team": "General Skywalker 501st",
-          "player": "DarthMalgus",
+          "team": "Sith Triumvirate",
+          "player": "The Omega",
           "filler": true
         },
         {
-          "team": "Mon Mothma w/ Luthen Rael",
-          "player": "Eytanobi",
+          "team": "Sith Triumvirate",
+          "player": "DAVE115",
           "filler": true
         }
       ],
