@@ -144,6 +144,19 @@
   .jctrl .count{margin-left:auto;color:var(--dim);font-size:12px;white-space:nowrap}
   .jev{border:1px solid var(--line);border-radius:11px;background:var(--card);margin:0 0 10px;overflow:hidden}
   .jev.unlocked{opacity:.55}
+  .glp{margin:6px 0 18px} .glp h3{margin:0 0 4px}
+  .glp .sub{margin:0 0 10px;font-size:12.5px;line-height:1.6}
+  .glt td{vertical-align:top} .glt td.l{text-align:left}
+  .glt td.gname{min-width:150px} .glt td.gships{min-width:130px}
+  .glt .dim{color:var(--dim);font-size:11.5px;font-weight:400}
+  .grole{display:flex;gap:8px;align-items:baseline;margin:0 0 4px}
+  .grole .glbl{flex:0 0 58px;font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+  .gchips{display:flex;flex-wrap:wrap;gap:3px 14px}
+  .gtoon{display:inline-flex;flex-wrap:wrap;align-items:center;gap:2px 4px;margin:0 0 3px;font-size:12.5px}
+  .ky{display:inline-block;font-size:10.5px;line-height:1.5;border-radius:20px;padding:0 7px;white-space:nowrap;border:1px solid;margin-left:4px}
+  .ky.light{color:#37b24d;border-color:rgba(55,178,77,.5);background:rgba(55,178,77,.08)}
+  .ky.mid{color:#c99a2e;border-color:rgba(224,181,61,.5);background:rgba(224,181,61,.08)}
+  .ky.heavy{color:#ff6b5e;border-color:rgba(255,107,94,.55);background:rgba(255,107,94,.1);font-weight:600}
   .jevh{display:flex;align-items:center;gap:10px;padding:11px 14px;cursor:pointer;flex-wrap:wrap}
   .jevh .rw{font-weight:700} .jevh .tt{color:var(--dim);font-size:12px}
   .jevh .ty{font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:20px;padding:1px 8px}
@@ -632,6 +645,15 @@ async function renderMods(code){
   drawUnits(); drawPool();
 }
 
+// Kyro = Mk 7 Kyrotech Shock Prod / Mk 9 Kyrotech Battle Computer pieces still to craft on the way to
+// G13. Every character needs 1 at G12, so ≤1 is light; 3+ is kyro-heavy.
+function kyroTag(k){
+  k = k || 0;
+  if (k >= 3) return `<span class="ky heavy" title="${k} kyro pieces still needed — kyro-heavy">${k} kyro · heavy</span>`;
+  if (k <= 1) return `<span class="ky light" title="${k ? "only the 1 kyro every character needs at G12" : "no kyro left to craft"}">${k} kyro</span>`;
+  return `<span class="ky mid" title="${k} kyro pieces still needed">${k} kyro</span>`;
+}
+
 // ---- journey / GL readiness tab (renders the JourneyReport payload in the site style) ------
 async function renderJourney(code){
   const host = document.getElementById("jrn");
@@ -646,6 +668,38 @@ async function renderJourney(code){
   const ready          = lockedSpecific.filter(e => e.needCount === 0);
   let filter = "locked", q = "", gm = false;   // gm = raw salvage
 
+  // ---- GL planner: locked Galactic Legends, fewest characters still below G13 first ----
+  function glPlanner(){
+    const ROLES = ["Tank","Attacker","Support","Healer"];
+    const gls = E.filter(e => e.gl && !e.unlocked && e.units && e.units.length).map(e => {
+      const chars = e.units.filter(u => !u.ship && (!u.owned || u.curGear < 13));   // G13 units are done gear-wise
+      const ships = e.units.filter(u => u.ship && !u.done);
+      return { e, chars, ships,
+        kyro: chars.reduce((s,u) => s + (u.kyro||0), 0),
+        heavy: chars.filter(u => (u.kyro||0) >= 3).length };
+    }).sort((a,b) => a.chars.length - b.chars.length || a.ships.length - b.ships.length || a.kyro - b.kyro);
+    if (!gls.length) return "";
+    const lvl = u => u.owned ? `${u.curStars}★ G${u.curGear}` : "0★ unowned";
+    const toon = u => `<div class="gtoon"><span>${esc(u.name)} <span class="dim">(${lvl(u)})</span></span>${kyroTag(u.kyro)}</div>`;
+    const ship = u => `<div class="gtoon"><span>${esc(u.name)} <span class="dim">(${u.owned ? `${u.curStars}★ → ${u.need}★` : `unowned, needs ${u.need}★`})</span></span></div>`;
+    const none = '<span class="dim">—</span>';
+    const byRole = g => ROLES.map(r => [r, g.chars.filter(u => (u.role || "Attacker") === r)]).filter(([, l]) => l.length)
+      .map(([r, l]) => `<div class="grole" data-testid="gl-role-${r.toLowerCase()}"><span class="glbl">${r}</span><div class="gchips">${l.map(toon).join("")}</div></div>`).join("");
+    const rows = gls.map((g,i) => `<tr data-testid="gl-row-${esc(g.e.rewardId||"")}">
+        <td class="num">${i+1}</td>
+        <td class="l gname"><b>${esc(g.e.reward||g.e.title)}</b><div class="dim">${esc(g.e.title)}</div></td>
+        <td class="num"><b>${g.chars.length}</b><div class="dim">${g.kyro} kyro${g.heavy ? ` · ${g.heavy} heavy` : ""}</div></td>
+        <td class="l">${byRole(g) || '<span class="dim">all at G13 ✓</span>'}</td>
+        <td class="l gships">${g.ships.map(ship).join("") || none}</td></tr>`).join("");
+    return `<section class="glp"><h3>GL planner</h3>
+      <p class="sub">Galactic Legends you haven’t unlocked, fewest characters still below Gear 13 first (ties: fewer ships, then less kyro).
+        Requirement lists and roles come from the game’s own Journey Guide. <span class="ky light">1 kyro</span> = only the one every character needs at G12;
+        <span class="ky heavy">heavy</span> = 3+ Kyrotech pieces (Mk 7 Shock Prod / Mk 9 Battle Computer) still to craft. Relic targets are in each GL’s card below.</p>
+      <div class="tblwrap"><table class="glt" data-testid="gl-planner"><thead><tr><th class="num">#</th><th class="l">Galactic Legend</th><th class="num">To G13</th>
+        <th class="l">Characters below G13, by role</th><th class="l">Ships</th></tr></thead>
+        <tbody>${rows}</tbody></table></div></section>`;
+  }
+
   host.innerHTML = `<h2>Journey / GL readiness</h2>
     <div class="cards">
       <div class="card"><div class="k">Unlocked</div><div class="v">${unlockedList.length}</div></div>
@@ -653,6 +707,7 @@ async function renderJourney(code){
       <div class="card"><div class="k">In progress</div><div class="v">${lockedSpecific.length-ready.length}</div></div>
       <div class="card"><div class="k">Faction-gated</div><div class="v">${factionOnly.length}</div></div>
     </div>
+    <div id="glplan"></div>
     <div class="jctrl">
       <div class="seg2" id="jfilter"><button data-f="locked" class="on">To unlock</button><button data-f="all">All</button><button data-f="unlocked">Unlocked</button></div>
       <div class="seg2" id="jgear"><button data-g="asm" class="on">Assembled</button><button data-g="raw">Raw salvage</button></div>
@@ -660,7 +715,10 @@ async function renderJourney(code){
       <span class="count" id="jcount"></span>
     </div>
     <div id="jlist"></div>
-    <p class="sub" style="margin-top:16px">Requirements from swgoh.wiki + game data. Every unit is also required at 7★ — shard counts are an upper bound ("banked shards aren't exposed by the API). Relic requirements include gear to G13 first.</p>`;
+    <p class="sub" style="margin-top:16px">Galactic Legend requirements come from the game’s own Journey Guide (refreshed when the game updates); other events from swgoh.wiki + game data. Every unit is also required at 7★ (ships: the stated stars) — shard counts are an upper bound ("banked shards aren't exposed by the API). Relic requirements include gear to G13 first.</p>`;
+
+  const glHost = host.querySelector("#glplan");
+  if (glHost) glHost.innerHTML = glPlanner();
 
   const listEl = host.querySelector("#jlist"), countEl = host.querySelector("#jcount"), qEl = host.querySelector("#jq");
   const chipsOf = (list, cls) => (list||[]).map(x => `<span class="chip${cls==="relic"?" relic":""}">${esc(x.name)} ×${fmt(x.qty)}</span>`).join("");
@@ -668,7 +726,7 @@ async function renderJourney(code){
 
   function unitRow(u){
     const cur = u.owned ? `${u.curStars}★ G${u.curGear}${u.curRelic>0?" R"+u.curRelic:""}` : "unowned";
-    const req = u.kind==="relic"?`7★ R${u.need}`:u.kind==="gear"?`7★ G${u.need}`:"7★";
+    const req = u.kind==="relic"?`7★ R${u.need}`:u.kind==="gear"?`7★ G${u.need}`:u.kind==="stars"?`${u.need}★`:"7★";
     const gList = gm ? u.salvage : u.gear, gCount = gm ? u.salvageCount : u.gearCount;
     const parts = [];
     if (u.relicCount) parts.push(u.relicCount+" relic");
@@ -678,7 +736,7 @@ async function renderJourney(code){
     const status = u.done ? '<span style="color:#5bc46f">✓</span>' : (parts.length ? parts.join(" + ") : "—");
     const caret = `<span class="jcaret">${exp?"▸":""}</span>`;
     const main = `<tr class="jrow${u.done?" done":""}${exp?" exp":""}"${exp?` onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('show')"`:""}>
-      <td class="l">${caret}${esc(u.name)}${u.owned?"":'<span class="jmiss">unowned</span>'}</td>
+      <td class="l">${caret}${esc(u.name)}${u.owned?"":'<span class="jmiss">unowned</span>'}${!u.done && !u.ship && (!u.owned || u.curGear < 13) && u.kyro != null ? kyroTag(u.kyro) : ""}</td>
       <td class="num">${cur}</td><td class="num">→</td><td class="num">${req}</td><td class="num">${status}</td></tr>`;
     if (!exp) return main;
     const sec = [];
