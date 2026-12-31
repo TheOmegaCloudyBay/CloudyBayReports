@@ -1,8 +1,8 @@
 [
   {
     "date": "2026-12-31",
-    "title": "Journey tab: new GL planner + corrected GL data",
-    "text": "Your player page's Journey tab now opens with a GL planner: every Galactic Legend you haven't unlocked, ranked by how many characters still need Gear 13, grouped by role, with a kyro mark on each toon (red = kyro-heavy, 3+ Kyrotech pieces). GL requirements now come straight from the game, so The Mandalorian and Grogu is in, GL Ahsoka is no longer wrongly shown as unlocked, and required ships (like Raddus and Negotiator) are listed.",
+    "title": "New GL Priorities tab + corrected GL data",
+    "text": "Your player page has a new GL Priorities tab: every Galactic Legend you haven't unlocked, ranked by how many characters still need Gear 13, with Tank / Attacker / Support / Healer each in its own column and a kyro mark on each toon (red = kyro-heavy, 3+ Kyrotech pieces). GL requirements now come straight from the game, so The Mandalorian and Grogu is in, GL Ahsoka is no longer wrongly shown as unlocked, and required ships (like Raddus and Negotiator) are listed.",
     "link": "player.html"
   },
   {
